@@ -3,7 +3,7 @@ title: "Weekly Materials & Readings"
 subtitle: "McCourt School of Public Policy, Georgetown University"
 ---
 
-The class meets on Mondays and Wednesdays. The readings for each week are listed in the [syllabus](syllabus.qmd). Slides and code will be posted here week by week, before each class.
+The class meets on Mondays and Wednesdays, 11:00am - 12:15pm. The readings for each week are listed in the [syllabus](syllabus.qmd). Slides and code will be posted here week by week, before each class.
 
 ## Week 1: Introduction and How Machines Learn
 

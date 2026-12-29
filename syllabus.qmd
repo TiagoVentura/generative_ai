@@ -23,8 +23,10 @@ A note on what this course is not. This is not a computational linguistics class
 
 -   Pronouns: He/Him
 -   Email: [tv186\@georgetown.edu](mailto:tv186@georgetown.edu)
--   Lectures: Mondays and Wednesdays, [time]
--   Office Hours: [day, time]
+-   Lectures: Mondays and Wednesdays, 11:00am - 12:15pm
+    -   Location: Room 510
+-   Office Hours: 4:00pm - 5:00pm, Wednesdays
+    -   Location: McCourt Building, 766
 
 ## Our classes
 

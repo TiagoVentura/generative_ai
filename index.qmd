@@ -19,8 +19,10 @@ The course is organized around three building blocks: theory, programming and ap
 
 -   Pronouns: He/Him
 -   Email: [tv186\@georgetown.edu](mailto:tv186@georgetown.edu)
--   Lectures: Mondays and Wednesdays, **\[time and room: TBD\]**
--   Office Hours: **\[TBD\]**
+-   Lectures: Mondays and Wednesdays, 11:00am - 12:15pm
+    -   Location: Room 510
+-   Office Hours: 4:00pm - 5:00pm, Wednesdays
+    -   Location: McCourt Building, 766
 
 ## Office Hours
 
