@@ -9,10 +9,6 @@ Generative AI, mostly via large language models (LLMs), is now deployed widely i
 
 The course is organized around three building blocks: theory, programming and application. The first covers how LLMs work (neural networks, word embeddings, the transformer architecture, pre-training, post-training procedures such as instruction tuning and reinforcement learning from human feedback (RLHF), alignment, and AI agents), with as little math as possible; the second block will teach you the basics of using pre-trained models through APIs. This block is a short introduction to programming — no prior coding experience assumed — focused on querying APIs and working with their outputs. We will use either Python or R, and I will decide between the two in the first weeks of the semester, after getting to know the class. The third block surveys applications, working through how applied researchers across fields are deploying these models. Agentic systems get particular attention. They are quickly changing how researchers code, prototype, and design studies, and I want to spend real time on them with you.
 
-This course has no formal prerequisites. Students with prior exposure to statistics — probability theory, hypothesis testing, regression — will more easily grasp the content. Similarly, prior exposure to programming and data science will help reduce your workload in the course. However, my goal is to make the content accessible for students without a prior background in statistics or programming.
-
-A note on what this course is not. This is not a computational linguistics class. The course will not cover processing raw text or training and fine-tuning machine learning models. All programming components of the course run through pre-trained models via APIs, so you'll write code that calls these models rather than build them from scratch.
-
 ## Class Website
 
 <https://tiagoventura.github.io/generative_ai/>
