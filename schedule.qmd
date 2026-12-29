@@ -1,0 +1,20 @@
+---
+title: "Weekly Materials & Readings"
+subtitle: "McCourt School of Public Policy, Georgetown University"
+---
+
+The class meets on Mondays and Wednesdays. The readings for each week are listed in the [syllabus](syllabus.qmd). Slides and code will be posted here week by week, before each class.
+
+## Week 1: Introduction and How Machines Learn
+
+**Wednesday, January 13**
+
+-   **Topics:** Review of the syllabus and class organization.
+
+-   **Lecture:** Week 1 (to be posted)
+
+**Wednesday, January 20**
+
+-   **Topics:** Introduction to Machine Learning: training, prediction, and evaluation.
+
+-   **Lecture:** Week 1 (to be posted)

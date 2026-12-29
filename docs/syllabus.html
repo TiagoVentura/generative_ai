@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.3.450">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Generative AI - Syllabus: Generative AI for Applied Research</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./logo_gtown.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark ">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./logo_gtown.png" alt="" class="navbar-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Generative AI</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html" rel="" target="">
+ <span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./syllabus.html" rel="" target="" aria-current="page">
+ <span class="menu-text">Syllabus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./schedule.html" rel="" target="">
+ <span class="menu-text">Weekly Materials</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./presentations.html" rel="" target="">
+ <span class="menu-text">Presentations</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./finalproject.html" rel="" target="">
+ <span class="menu-text">Final Project</span></a>
+  </li>  
+</ul>
+            <div class="quarto-navbar-tools ms-auto">
+</div>
+          </div> <!-- /navcollapse -->
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#course-description" id="toc-course-description" class="nav-link active" data-scroll-target="#course-description">Course Description</a></li>
+  <li><a href="#instructor" id="toc-instructor" class="nav-link" data-scroll-target="#instructor">Instructor</a></li>
+  <li><a href="#our-classes" id="toc-our-classes" class="nav-link" data-scroll-target="#our-classes">Our classes</a></li>
+  <li><a href="#required-materials" id="toc-required-materials" class="nav-link" data-scroll-target="#required-materials">Required Materials</a></li>
+  <li><a href="#course-infrastructure" id="toc-course-infrastructure" class="nav-link" data-scroll-target="#course-infrastructure">Course Infrastructure</a></li>
+  <li><a href="#ai-coding-agents" id="toc-ai-coding-agents" class="nav-link" data-scroll-target="#ai-coding-agents">AI Coding Agents</a></li>
+  <li><a href="#weekly-schedule-readings" id="toc-weekly-schedule-readings" class="nav-link" data-scroll-target="#weekly-schedule-readings">Weekly Schedule &amp; Readings</a>
+  <ul class="collapse">
+  <li><a href="#week-1-introduction-and-how-machines-learn-january-13-and-january-20" id="toc-week-1-introduction-and-how-machines-learn-january-13-and-january-20" class="nav-link" data-scroll-target="#week-1-introduction-and-how-machines-learn-january-13-and-january-20">Week 1: Introduction and How Machines Learn (January 13 and January 20)</a></li>
+  <li><a href="#week-2-neural-networks-and-word-embeddings-january-25-and-january-27" id="toc-week-2-neural-networks-and-word-embeddings-january-25-and-january-27" class="nav-link" data-scroll-target="#week-2-neural-networks-and-word-embeddings-january-25-and-january-27">Week 2: Neural Networks and Word Embeddings (January 25 and January 27)</a></li>
+  <li><a href="#week-3-transformers-and-ai-evaluation-february-1-and-february-3" id="toc-week-3-transformers-and-ai-evaluation-february-1-and-february-3" class="nav-link" data-scroll-target="#week-3-transformers-and-ai-evaluation-february-1-and-february-3">Week 3: Transformers and AI Evaluation (February 1 and February 3)</a></li>
+  <li><a href="#week-4-training-large-language-models-pre-training-and-post-training-february-8-and-february-10" id="toc-week-4-training-large-language-models-pre-training-and-post-training-february-8-and-february-10" class="nav-link" data-scroll-target="#week-4-training-large-language-models-pre-training-and-post-training-february-8-and-february-10">Week 4: Training Large Language Models: Pre-training and Post-training (February 8 and February 10)</a></li>
+  <li><a href="#week-5-alignment-and-ai-agents-february-16-and-february-17" id="toc-week-5-alignment-and-ai-agents-february-16-and-february-17" class="nav-link" data-scroll-target="#week-5-alignment-and-ai-agents-february-16-and-february-17">Week 5: Alignment and AI Agents (February 16 and February 17)</a></li>
+  <li><a href="#week-6-midterm-and-introduction-to-programming-february-22-and-february-24" id="toc-week-6-midterm-and-introduction-to-programming-february-22-and-february-24" class="nav-link" data-scroll-target="#week-6-midterm-and-introduction-to-programming-february-22-and-february-24">Week 6: Midterm and Introduction to Programming (February 22 and February 24)</a></li>
+  <li><a href="#spring-break-march-1-5" id="toc-spring-break-march-1-5" class="nav-link" data-scroll-target="#spring-break-march-1-5">Spring Break (March 1-5)</a></li>
+  <li><a href="#week-7-working-with-llms-through-apis-march-8-and-march-10" id="toc-week-7-working-with-llms-through-apis-march-8-and-march-10" class="nav-link" data-scroll-target="#week-7-working-with-llms-through-apis-march-8-and-march-10">Week 7: Working with LLMs through APIs (March 8 and March 10)</a></li>
+  <li><a href="#week-8-prompting-and-ai-evals-march-15-and-march-17" id="toc-week-8-prompting-and-ai-evals-march-15-and-march-17" class="nav-link" data-scroll-target="#week-8-prompting-and-ai-evals-march-15-and-march-17">Week 8: Prompting and AI Evals (March 15 and March 17)</a></li>
+  <li><a href="#week-9-classification-and-ideological-scaling-with-llms-march-22-and-march-24" id="toc-week-9-classification-and-ideological-scaling-with-llms-march-22-and-march-24" class="nav-link" data-scroll-target="#week-9-classification-and-ideological-scaling-with-llms-march-22-and-march-24">Week 9: Classification and Ideological Scaling with LLMs (March 22 and March 24)</a></li>
+  <li><a href="#week-10-surveys-with-ai-tailored-experiments-ai-conversations-and-open-ended-responses-march-31-and-april-5" id="toc-week-10-surveys-with-ai-tailored-experiments-ai-conversations-and-open-ended-responses-march-31-and-april-5" class="nav-link" data-scroll-target="#week-10-surveys-with-ai-tailored-experiments-ai-conversations-and-open-ended-responses-march-31-and-april-5">Week 10: Surveys with AI: Tailored Experiments, AI Conversations, and Open-Ended Responses (March 31 and April 5)</a></li>
+  <li><a href="#week-11-synthetic-data-april-7-and-april-12" id="toc-week-11-synthetic-data-april-7-and-april-12" class="nav-link" data-scroll-target="#week-11-synthetic-data-april-7-and-april-12">Week 11: Synthetic Data (April 7 and April 12)</a></li>
+  <li><a href="#week-12-persuasion-and-attitudes-april-14-and-april-19" id="toc-week-12-persuasion-and-attitudes-april-14-and-april-19" class="nav-link" data-scroll-target="#week-12-persuasion-and-attitudes-april-14-and-april-19">Week 12: Persuasion and Attitudes (April 14 and April 19)</a></li>
+  <li><a href="#week-13-agents-in-research-april-21-and-april-26" id="toc-week-13-agents-in-research-april-21-and-april-26" class="nav-link" data-scroll-target="#week-13-agents-in-research-april-21-and-april-26">Week 13: Agents in Research (April 21 and April 26)</a></li>
+  <li><a href="#week-14-final-project-preparation-and-presentations-april-28-and-may-3" id="toc-week-14-final-project-preparation-and-presentations-april-28-and-may-3" class="nav-link" data-scroll-target="#week-14-final-project-preparation-and-presentations-april-28-and-may-3">Week 14: Final Project Preparation and Presentations (April 28 and May 3)</a></li>
+  </ul></li>
+  <li><a href="#course-requirements" id="toc-course-requirements" class="nav-link" data-scroll-target="#course-requirements">Course Requirements</a>
+  <ul class="collapse">
+  <li><a href="#participation-10" id="toc-participation-10" class="nav-link" data-scroll-target="#participation-10">Participation (10%)</a></li>
+  <li><a href="#quizzes-20" id="toc-quizzes-20" class="nav-link" data-scroll-target="#quizzes-20">Quizzes (20%)</a></li>
+  <li><a href="#midterm-20" id="toc-midterm-20" class="nav-link" data-scroll-target="#midterm-20">Midterm (20%)</a></li>
+  <li><a href="#student-presentation-20" id="toc-student-presentation-20" class="nav-link" data-scroll-target="#student-presentation-20">Student Presentation (20%)</a></li>
+  <li><a href="#final-project-ai-eval-30" id="toc-final-project-ai-eval-30" class="nav-link" data-scroll-target="#final-project-ai-eval-30">Final Project: AI Eval (30%)</a></li>
+  <li><a href="#grading" id="toc-grading" class="nav-link" data-scroll-target="#grading">Grading</a></li>
+  <li><a href="#communication" id="toc-communication" class="nav-link" data-scroll-target="#communication">Communication</a></li>
+  </ul></li>
+  <li><a href="#electronic-devices" id="toc-electronic-devices" class="nav-link" data-scroll-target="#electronic-devices">Electronic Devices</a></li>
+  <li><a href="#georgetown-policies" id="toc-georgetown-policies" class="nav-link" data-scroll-target="#georgetown-policies">Georgetown Policies</a>
+  <ul class="collapse">
+  <li><a href="#disability" id="toc-disability" class="nav-link" data-scroll-target="#disability">Disability</a></li>
+  <li><a href="#important-academic-policies-and-academic-integrity" id="toc-important-academic-policies-and-academic-integrity" class="nav-link" data-scroll-target="#important-academic-policies-and-academic-integrity">Important Academic Policies and Academic Integrity</a></li>
+  <li><a href="#statement-on-sexual-misconduct" id="toc-statement-on-sexual-misconduct" class="nav-link" data-scroll-target="#statement-on-sexual-misconduct">Statement on Sexual Misconduct</a></li>
+  <li><a href="#provosts-policy-on-religious-observances" id="toc-provosts-policy-on-religious-observances" class="nav-link" data-scroll-target="#provosts-policy-on-religious-observances">Provost’s Policy on Religious Observances</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Syllabus: Generative AI for Applied Research</h1>
+<p class="subtitle lead">McCourt School of Public Policy, Georgetown University</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<p><a href="syllabus_generative_ai.pdf"><strong>Download a PDF Version here</strong></a></p>
+<section id="course-description" class="level2">
+<h2 class="anchored" data-anchor-id="course-description">Course Description</h2>
+<p>Generative AI, mostly via large language models (LLMs), is now deployed widely in many scientific research fields. Applications cover classifying open-ended survey responses at scale, simulating populations of synthetic respondents, scaling political texts on ideological dimensions, designing tailored survey instruments, understanding aspects of the human-like behavior of models, studying how interactions with models shape social and political attitudes, and, most recently, using agentic systems to perform end-to-end research pipelines. This research is interdisciplinary, cutting across fields like economics, information science, cognitive psychology, political science, public policy, and, of course, computer science. The goal of this course is to teach you about generative AI tools and their practical use cases. And we will do this by learning from how they have been deployed in scientific research. The class is built around a simple premise: a deep understanding of how interdisciplinary research is using generative AI today is the best preparation for you to learn how to use it in the research or analytics jobs you will get when you leave Georgetown.</p>
+<p>The course is organized around three building blocks: theory, programming and application. The first covers how LLMs work (neural networks, word embeddings, the transformer architecture, pre-training, post-training procedures such as instruction tuning and reinforcement learning from human feedback (RLHF), alignment, and AI agents), with as little math as possible; the second block will teach you the basics of using pre-trained models through APIs. This block is a short introduction to programming — no prior coding experience assumed — focused on querying APIs and working with their outputs. We will use either Python or R, and I will decide between the two in the first weeks of the semester, after getting to know the class. The third block surveys applications, working through how applied researchers across fields are deploying these models. Agentic systems get particular attention. They are quickly changing how researchers code, prototype, and design studies, and I want to spend real time on them with you.</p>
+<p>This course has no formal prerequisites. Students with prior exposure to statistics — probability theory, hypothesis testing, regression — will more easily grasp the content. Similarly, prior exposure to programming and data science will help reduce your workload in the course. However, my goal is to make the content accessible for students without a prior background in statistics or programming.</p>
+<p>A note on what this course is not. This is not a computational linguistics class. The course will not cover processing raw text or training and fine-tuning machine learning models. All programming components of the course run through pre-trained models via APIs, so you’ll write code that calls these models rather than build them from scratch.</p>
+</section>
+<section id="instructor" class="level2">
+<h2 class="anchored" data-anchor-id="instructor">Instructor</h2>
+<p><a href="https://www.venturatiago.com/">Professor Tiago Ventura</a></p>
+<ul>
+<li>Pronouns: He/Him</li>
+<li>Email: <a href="mailto:tv186@georgetown.edu">tv186@georgetown.edu</a></li>
+<li>Lectures: Mondays and Wednesdays, [time]</li>
+<li>Office Hours: [day, time]</li>
+</ul>
+</section>
+<section id="our-classes" class="level2">
+<h2 class="anchored" data-anchor-id="our-classes">Our classes</h2>
+<p>This class meets twice a week. The structure of our meetings changes across the three blocks of the course:</p>
+<ul>
+<li><p><strong>Theory (Weeks 1-5).</strong> These meetings are lectures. I will cover the concepts with as little math as possible, and we will reserve the last part of every lecture for discussion.</p></li>
+<li><p><strong>Programming (Weeks 6-8).</strong> Most meetings are hands-on. You will run, change, and explain code that I provide. No previous experience is needed. This block starts with the midterm, and ends with a class to discuss the proposals for your final project.</p></li>
+<li><p><strong>Applications (Weeks 9-13).</strong> Each week has a single theme. The first meeting is a lecture. In the second meeting, students present the applied papers, we discuss them, and I will show how you can implement some of these applications with code.</p></li>
+</ul>
+<p><strong>Student presentations:</strong> Each student will present one of the applied papers listed in the weekly schedule. See the description of the presentations in the Course Requirements section below. <strong>Everyone must read all the applied papers</strong>, including the ones you are not presenting. This is important because the quizzes will cover these papers.</p>
+</section>
+<section id="required-materials" class="level2">
+<h2 class="anchored" data-anchor-id="required-materials">Required Materials</h2>
+<p><strong>Readings</strong>: We will rely primarily on the following textbook, which is freely available online:</p>
+<ul>
+<li><p>Daniel Jurafsky and James H. Martin. <a href="https://web.stanford.edu/~jurafsky/slp3/">Speech and Language Processing, 3rd Edition draft (August 2026).</a> - [SLP]</p></li>
+<li><p>Weekly articles that are listed below in the weekly materials</p></li>
+</ul>
+<p>We will use the textbook in two different ways:</p>
+<ul>
+<li><p><strong>Chapter 1 is mandatory.</strong> This chapter is a general introduction to how LLMs work, with very little math. We will read most of it, in parts, during the theory and programming blocks of the course. You will find these sections under <strong>Required Readings</strong> in the weekly schedule.</p></li>
+<li><p><strong>The other chapters are for in-depth coverage.</strong> These chapters are relatively heavy on math and computer science concepts, and they are not mandatory. You will find them under <strong>In-depth Coverage</strong> in the weekly schedule. How much you read will depend on how much of the math behind LLMs you have the prerequisites for, and are interested in understanding.</p></li>
+</ul>
+<p>As I said, I will introduce you to the models and applications in general terms, without covering their mathematical foundations extensively. If you are interested in fully capturing these foundations, the in-depth chapters will be useful for you. Read as much as you can, and bring questions to class. I will do my best to answer them.</p>
+</section>
+<section id="course-infrastructure" class="level2">
+<h2 class="anchored" data-anchor-id="course-infrastructure">Course Infrastructure</h2>
+<p><strong>Class Website</strong>: A class website will be used throughout the course and should be checked on a regular basis for lecture materials and required readings.</p>
+<p><strong>Class Slack Channel</strong>: The class also has a dedicated slack channel [link to be added]. The channel serves as an open forum to discuss, collaborate, pose problems/questions, and offer solutions. Students are encouraged to pose any questions they have there as this will provide me the means of answering the question so that all can see the response. If you’re unfamiliar with Slack, please consult the following start-up tutorial (https://get.slack.help/hc/en-us/articles/218080037-Getting-started-for-new-members).</p>
+</section>
+<section id="ai-coding-agents" class="level2">
+<h2 class="anchored" data-anchor-id="ai-coding-agents">AI Coding Agents</h2>
+<p>I suggest you sign up for an AI coding agent, such as Claude Code or Codex, so you can practice with the things I will show you in class. In a programming class, either on Generative AI or Computational Linguistics, I would expect you to write most code by yourself. This is an applied class, with no formal prerequisites, so I will encourage you to use agents to help you write code, speed up your learning, and be more productive. These tools require a paid subscription. Treat them as a textbook I am suggesting you acquire. Current AI plans provided by Georgetown still do not cover coding agents. This is not mandatory, and your grade does not depend on it, but it will be helpful for your final project.</p>
+</section>
+<section id="weekly-schedule-readings" class="level2">
+<h2 class="anchored" data-anchor-id="weekly-schedule-readings">Weekly Schedule &amp; Readings</h2>
+<section id="week-1-introduction-and-how-machines-learn-january-13-and-january-20" class="level3">
+<h3 class="anchored" data-anchor-id="week-1-introduction-and-how-machines-learn-january-13-and-january-20">Week 1: Introduction and How Machines Learn (January 13 and January 20)</h3>
+<p><strong>Wednesday, January 13 - Lecture:</strong> Review of the syllabus and class organization.</p>
+<p><strong>Wednesday, January 20 - Lecture:</strong> Introduction to Machine Learning: training, prediction, and evaluation.</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/1.pdf">[SLP] - Chapter 1, “Introduction”, sections 1.1 and 1.2</a></p></li>
+<li><p>James, Gareth, Daniela Witten, Trevor Hastie, Robert Tibshirani, and Jonathan Taylor. 2023. <a href="https://www.statlearning.com/">“An Introduction to Statistical Learning: With Applications in Python.”</a> Springer. Chapter 2.</p></li>
+</ul>
+<p><strong>In-depth Coverage</strong>:</p>
+<ul>
+<li><a href="https://web.stanford.edu/~jurafsky/slp3/4.pdf">[SLP] - Chapter 4, “Logistic Regression and Text Classification”</a></li>
+</ul>
+<p><strong>Additional Materials</strong>:</p>
+<ul>
+<li>3Blue1Brown. 2024. <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">“Large Language Models explained briefly.”</a> Video, 8 minutes.</li>
+</ul>
+</section>
+<section id="week-2-neural-networks-and-word-embeddings-january-25-and-january-27" class="level3">
+<h3 class="anchored" data-anchor-id="week-2-neural-networks-and-word-embeddings-january-25-and-january-27">Week 2: Neural Networks and Word Embeddings (January 25 and January 27)</h3>
+<p><strong>Monday, January 25 - Lecture:</strong> Introduction to Neural Networks.</p>
+<p><strong>Wednesday, January 27 - Lecture:</strong> Representing words as numbers: Bag of Words and Embeddings</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><a href="https://web.stanford.edu/~jurafsky/slp3/1.pdf">[SLP] - Chapter 1, section 1.3</a></li>
+</ul>
+<p><strong>In-depth Coverage</strong>:</p>
+<ul>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/6.pdf">[SLP] - Chapter 6, “Neural Networks”</a></p></li>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/5.pdf">[SLP] - Chapter 5, “Embeddings”</a></p></li>
+</ul>
+<p><strong>Additional Materials</strong>:</p>
+<ul>
+<li><p>Lin, Gechun, and Christopher Lucas. 2023. <a href="https://christopherlucas.org/files/PDFs/nn_chapter.pdf">“An Introduction to Neural Networks for the Social Sciences.”</a></p></li>
+<li><p>Lee, Timothy B. 2024. <a href="https://www.understandingai.org/p/why-the-deep-learning-boom-caught">“Why the deep learning boom caught almost everyone by surprise.”</a> Understanding AI.</p></li>
+<li><p>Pavlus, John. 2024. <a href="https://www.quantamagazine.org/how-embeddings-encode-what-words-mean-sort-of-20240918/">“How ‘Embeddings’ Encode What Words Mean — Sort Of.”</a> Quanta Magazine.</p></li>
+<li><p>Amini, Alexander. 2026. <a href="https://www.youtube.com/watch?v=II4giR4vOOo">“MIT Introduction to Deep Learning | 6.S191.”</a> Video, 56 minutes.</p></li>
+<li><p>3Blue1Brown. 2017. <a href="https://www.youtube.com/watch?v=aircAruvnKk">“But what is a neural network?”</a> Video, 19 minutes.</p></li>
+<li><p>3Blue1Brown. 2024. <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs&amp;list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&amp;index=5">“Large Language Models explained briefly.”</a> Video, 8 minutes.</p></li>
+</ul>
+</section>
+<section id="week-3-transformers-and-ai-evaluation-february-1-and-february-3" class="level3">
+<h3 class="anchored" data-anchor-id="week-3-transformers-and-ai-evaluation-february-1-and-february-3">Week 3: Transformers and AI Evaluation (February 1 and February 3)</h3>
+<p><strong>Monday, February 1 - Lecture:</strong> Tokens, attention, and the transformer architecture.</p>
+<p><strong>Wednesday, February 3 - Lecture:</strong> Limitations of LLMs: AI evaluation.</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/1.pdf">[SLP] - Chapter 1, section 1.9, and “Some Remaining Limitations” at the end of section 1.10</a></p></li>
+<li><p>Wallach, Hanna, et al.&nbsp;2025. <a href="https://arxiv.org/abs/2502.00561">“Position: Evaluating Generative AI Systems Is a Social Science Measurement Challenge.”</a> Proceedings of the 42nd International Conference on Machine Learning (ICML).</p></li>
+<li><p>Kapoor, Sayash, et al.&nbsp;2026. <a href="https://arxiv.org/abs/2605.20520">“Open-World Evaluations for Measuring Frontier AI Capabilities.”</a> arXiv preprint.</p></li>
+</ul>
+<p><strong>In-depth Coverage</strong>:</p>
+<ul>
+<li><a href="https://web.stanford.edu/~jurafsky/slp3/7.pdf">[SLP] - Chapter 7, “Transformers and Pretraining”</a></li>
+</ul>
+<p><strong>Additional Materials</strong>:</p>
+<ul>
+<li><p>Lee, Timothy B., and Sean Trott. 2023. <a href="https://www.understandingai.org/p/large-language-models-explained-with">“Large language models, explained with a minimum of math and jargon.”</a> Understanding AI.</p></li>
+<li><p>Alammar, Jay. 2018. <a href="https://jalammar.github.io/illustrated-transformer/">“The Illustrated Transformer.”</a></p></li>
+<li><p>3Blue1Brown. 2024. <a href="https://www.youtube.com/watch?v=wjZofJX0v4M&amp;list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&amp;index=6">“Transformers, the tech behind LLMs.”</a> Video, 27 minutes.</p></li>
+</ul>
+</section>
+<section id="week-4-training-large-language-models-pre-training-and-post-training-february-8-and-february-10" class="level3">
+<h3 class="anchored" data-anchor-id="week-4-training-large-language-models-pre-training-and-post-training-february-8-and-february-10">Week 4: Training Large Language Models: Pre-training and Post-training (February 8 and February 10)</h3>
+<p><strong>Monday, February 8 - Lecture + In-class Quiz:</strong> Pre-training: data, next-word prediction, and costs. <strong>We will start the class with the in-class quiz.</strong></p>
+<p><strong>Wednesday, February 10 - Lecture:</strong> Post-training: instruction tuning, learning from human feedback, and reasoning models.</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><a href="https://web.stanford.edu/~jurafsky/slp3/1.pdf">[SLP] - Chapter 1, section 1.6</a></li>
+</ul>
+<p><strong>In-depth Coverage</strong>:</p>
+<ul>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/7.pdf">[SLP] - Chapter 7, section 7.7</a></p></li>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/8.pdf">[SLP] - Chapter 8, “Post-training”</a></p></li>
+</ul>
+<p><strong>Additional Materials</strong>:</p>
+<ul>
+<li><p>Chiang, Ted. 2023. <a href="https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web">“ChatGPT Is a Blurry JPEG of the Web.”</a> The New Yorker.</p></li>
+<li><p>Lee, Timothy B. 2025. <a href="https://www.understandingai.org/p/reinforcement-learning-explained">“Reinforcement learning, explained with a minimum of math and jargon.”</a> Understanding AI.</p></li>
+<li><p>Dzieza, Josh. 2023. <a href="https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots">“Inside the AI Factory.”</a> The Verge.</p></li>
+</ul>
+</section>
+<section id="week-5-alignment-and-ai-agents-february-16-and-february-17" class="level3">
+<h3 class="anchored" data-anchor-id="week-5-alignment-and-ai-agents-february-16-and-february-17">Week 5: Alignment and AI Agents (February 16 and February 17)</h3>
+<p><strong>Tuesday, February 16 - Lecture:</strong> Alignment: values, sycophancy, and safety.</p>
+<p><strong>Wednesday, February 17 - Lecture:</strong> AI Agents: models, tools, loops, and memory.</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/1.pdf">[SLP] - Chapter 1, sections 1.8, 1.10 and 1.11</a></p></li>
+<li><p>Bai, Yuntao, et al.&nbsp;2022. <a href="https://arxiv.org/abs/2212.08073">“Constitutional AI: Harmlessness from AI Feedback.”</a> arXiv preprint.</p></li>
+<li><p>Codreanu, Mihai, Alex Imas, Juan Mateos-Garcia, et al.&nbsp;2026. <a href="https://arxiv.org/abs/2609.28504">“AI in Science: Early Insights.”</a> arXiv preprint.</p></li>
+</ul>
+<p><strong>In-depth Coverage</strong>:</p>
+<ul>
+<li><a href="https://web.stanford.edu/~jurafsky/slp3/8.pdf">[SLP] - Chapter 8, sections 8.3 and 8.4</a></li>
+</ul>
+<p><strong>Additional Materials</strong>:</p>
+<ul>
+<li><p>Mitchell, Melanie. 2022. <a href="https://www.quantamagazine.org/what-does-it-mean-to-align-ai-with-human-values-20221213/">“What Does It Mean to Align AI With Human Values?”</a> Quanta Magazine.</p></li>
+<li><p>Cheng, Myra, Cinoo Lee, Pranav Khadpe, Sunny Yu, Dyllan Han, and Dan Jurafsky. 2026. <a href="https://doi.org/10.1126/science.aec8352">“Sycophantic AI decreases prosocial intentions and promotes dependence.”</a> Science 391(6792).</p></li>
+<li><p>Bianchi, Federico, Mirac Suzgun, Giuseppe Attanasio, Paul Röttger, Dan Jurafsky, Tatsunori Hashimoto, and James Zou. 2024. <a href="https://arxiv.org/abs/2309.07875">“Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions.”</a> International Conference on Learning Representations (ICLR).</p></li>
+<li><p>Arnold, Christian, Ernesto Calvo, Guadalupe Gonzalez, Sebastián Vallejo Vera, and Tiago Ventura. 2026. <a href="https://arxiv.org/abs/2610.30785">“Invisibilization as a Source of Probability Bias in Language Models.”</a> arXiv preprint.</p></li>
+</ul>
+</section>
+<section id="week-6-midterm-and-introduction-to-programming-february-22-and-february-24" class="level3">
+<h3 class="anchored" data-anchor-id="week-6-midterm-and-introduction-to-programming-february-22-and-february-24">Week 6: Midterm and Introduction to Programming (February 22 and February 24)</h3>
+<p><strong>Monday, February 22 - Midterm.</strong> In-class midterm covering the theoretical block (Weeks 1-5).</p>
+<p><strong>Wednesday, February 24 - Coding:</strong> Introduction to notebooks, and running your first code. A bit of terminal. No previous experience needed. I will provide the notebooks for all the coding meetings.</p>
+</section>
+<section id="spring-break-march-1-5" class="level3">
+<h3 class="anchored" data-anchor-id="spring-break-march-1-5">Spring Break (March 1-5)</h3>
+</section>
+<section id="week-7-working-with-llms-through-apis-march-8-and-march-10" class="level3">
+<h3 class="anchored" data-anchor-id="week-7-working-with-llms-through-apis-march-8-and-march-10">Week 7: Working with LLMs through APIs (March 8 and March 10)</h3>
+<p><strong>Monday, March 8 - Coding:</strong> What APIs are, and how to get data from them.</p>
+<p><strong>Wednesday, March 10 - Coding:</strong> Working with APIs: sending texts to a model, costs, and data privacy.</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><p>Bail, Chris. <a href="https://cbail.github.io/textasdata/apis/rmarkdown/Application_Programming_interfaces.html">“Application Programming Interfaces.”</a> The code is in R, so pay more attention to the concepts.</p></li>
+<li><p>Davidson, Thomas. 2024. <a href="https://doi.org/10.1177/23780231241259651">“Start Generating: Harnessing Generative Artificial Intelligence for Sociological Research.”</a> Socius 10.</p></li>
+</ul>
+</section>
+<section id="week-8-prompting-and-ai-evals-march-15-and-march-17" class="level3">
+<h3 class="anchored" data-anchor-id="week-8-prompting-and-ai-evals-march-15-and-march-17">Week 8: Prompting and AI Evals (March 15 and March 17)</h3>
+<p><strong>Monday, March 15 - Coding:</strong> Prompting and structured outputs.</p>
+<p><strong>Wednesday, March 17 - In-class Exercise:</strong> Final project proposals. Each student will submit a one-page description of their AI Eval before class, and we will use this class to discuss your ideas. See the final project section below.</p>
+<p><strong>Required Readings</strong>:</p>
+<ul>
+<li><p><a href="https://web.stanford.edu/~jurafsky/slp3/1.pdf">[SLP] - Chapter 1, section 1.7</a></p></li>
+<li><p>Hall, Andy. 2026. <a href="https://freesystems.substack.com/p/an-army-of-citizens-building-evals">“An army of citizens building evals.”</a> Free Systems (Substack).</p></li>
+<li><p>Brown, Tom B., et al.&nbsp;2020. <a href="https://proceedings.neurips.cc/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf">“Language Models are Few-Shot Learners.”</a> Advances in Neural Information Processing Systems 33.</p></li>
+</ul>
+</section>
+<section id="week-9-classification-and-ideological-scaling-with-llms-march-22-and-march-24" class="level3">
+<h3 class="anchored" data-anchor-id="week-9-classification-and-ideological-scaling-with-llms-march-22-and-march-24">Week 9: Classification and Ideological Scaling with LLMs (March 22 and March 24)</h3>
+<p><strong>Monday, March 22 - Lecture:</strong> Text annotation with LLMs, validation, and ideological scaling.</p>
+<p><strong>Wednesday, March 24 - Readings + Coding:</strong> Student presentations and discussion of the applied papers. Coding: using LLMs to label and scale texts.</p>
+<p><strong>Applied Papers</strong>:</p>
+<ul>
+<li><p>Rathje, Steve, Dan-Mircea Mirea, Ilia Sucholutsky, Raja Marjieh, Claire E. Robertson, and Jay J. Van Bavel. 2024. <a href="https://doi.org/10.1073/pnas.2308950121">“GPT is an effective tool for multilingual psychological text analysis.”</a> Proceedings of the National Academy of Sciences 121(34).</p></li>
+<li><p>Le Mens, Gaël, and Aina Gallego. 2025. <a href="https://doi.org/10.1017/pan.2024.29">“Positioning Political Texts with Large Language Models by Asking and Averaging.”</a> Political Analysis 33(3): 274-282.</p></li>
+<li><p>Wu, Patrick Y., Jonathan Nagler, Joshua A. Tucker, and Solomon Messing. 2023. <a href="https://arxiv.org/abs/2303.12057">“Large Language Models Can Be Used to Estimate the Latent Positions of Politicians.”</a> arXiv preprint.</p></li>
+</ul>
+<p><strong>Optional Readings</strong>:</p>
+<ul>
+<li><p>Vallejo Vera, Sebastián, and Hunter Driggers. 2025. <a href="https://doi.org/10.1057/s41599-025-05834-4">“LLMs as annotators: the effect of party cues on labelling decisions by large language models.”</a> Humanities and Social Sciences Communications 12.</p></li>
+<li><p>Törnberg, Petter, and Juliana Chueri. 2025. <a href="https://arxiv.org/abs/2503.22411">“Elite political incivility is rising across democracies.”</a> arXiv preprint.</p></li>
+</ul>
+</section>
+<section id="week-10-surveys-with-ai-tailored-experiments-ai-conversations-and-open-ended-responses-march-31-and-april-5" class="level3">
+<h3 class="anchored" data-anchor-id="week-10-surveys-with-ai-tailored-experiments-ai-conversations-and-open-ended-responses-march-31-and-april-5">Week 10: Surveys with AI: Tailored Experiments, AI Conversations, and Open-Ended Responses (March 31 and April 5)</h3>
+<p><strong>Wednesday, March 31 - Lecture + In-class Quiz:</strong> Surveys with AI: tailored experiments, AI interviewers, and open-ended responses. <strong>We will start the class with the in-class quiz.</strong></p>
+<p><strong>Monday, April 5 - Readings + Coding:</strong> Student presentations and discussion of the applied papers. Coding: using LLMs to analyze open-ended responses.</p>
+<p><strong>Applied Papers</strong>:</p>
+<ul>
+<li><p>Tailored experiments: Velez, Yamil Ricardo, and Patrick Liu. 2025. <a href="https://doi.org/10.1017/S0003055424000819">“Confronting Core Issues: A Critical Assessment of Attitude Polarization Using Tailored Experiments.”</a> American Political Science Review 119(2): 1036-1053.</p></li>
+<li><p>AI conversations: Barari, Soubhik, Jarret Angbazo, Natalie Wang, Leah Christian, Elizabeth Dean, Zoe Slowinski, and Brandon Sepulvado. 2026. <a href="https://doi.org/10.18148/srm/2026.v20i2.8624">“AI-Assisted Conversational Interviewing: Effects on Data Quality and Respondent Experience.”</a> Survey Research Methods 20(2): 161-180.</p></li>
+<li><p>Human or AI: Paik, Sejin, Tiago Ventura, Rebecca Ansell, Leticia Bode, Autumn Toney-Wails, and Lisa Singh. 2026. <a href="https://doi.org/10.1073/pnas.2534309123">“Humans show limited ability to distinguish human-authored from AI-generated political content on social media.”</a> Proceedings of the National Academy of Sciences 123(48).</p></li>
+<li><p>Open-ended responses: Mellon, Jonathan, Jack Bailey, Ralph Scott, James Breckwoldt, Marta Miori, and Phillip Schmedeman. 2024. <a href="https://doi.org/10.1177/20531680241231468">“Do AIs know what the most important issue is? Using language models to code open-text social survey responses at scale.”</a> Research &amp; Politics 11(1).</p></li>
+</ul>
+<p><strong>Optional Readings</strong>:</p>
+<ul>
+<li><p>Velez, Yamil Ricardo, and Patrick Liu. 2026. <a href="https://www.cambridge.org/core/elements/tailored-experiments/F961C3027D46830327E12CB78952F4CE"><em>Tailored Experiments: Personalized Interventions Using Generative AI</em></a>. Cambridge Elements in Experimental Political Science. Cambridge University Press.</p></li>
+<li><p>Velez, Yamil Ricardo. 2025. <a href="https://doi.org/10.1017/pan.2024.34">“Crowdsourced Adaptive Surveys.”</a> Political Analysis 33(4): 284-297.</p></li>
+<li><p>Velez, Yamil Ricardo. 2026. <a href="https://doi.org/10.1111/pops.70206">“Political psychology in an era of personalization: Misinformation research, generative AI, and the promise of tailored experiments.”</a> Political Psychology 47(S1).</p></li>
+<li><p>Ashwin, Julian, Aditya Chhabra, and Vijayendra Rao. 2026. <a href="https://doi.org/10.1177/00491241251338246">“Using Large Language Models for Qualitative Analysis can Introduce Serious Bias.”</a> Sociological Methods &amp; Research 55(3): 795-839.</p></li>
+</ul>
+</section>
+<section id="week-11-synthetic-data-april-7-and-april-12" class="level3">
+<h3 class="anchored" data-anchor-id="week-11-synthetic-data-april-7-and-april-12">Week 11: Synthetic Data (April 7 and April 12)</h3>
+<p><strong>Wednesday, April 7 - Lecture:</strong> Synthetic data: silicon samples, algorithmic fidelity, and their limits.</p>
+<p><strong>Monday, April 12 - Readings + Coding:</strong> Student presentations and discussion of the applied papers. Coding: simulating survey respondents and comparing them with real data.</p>
+<p><strong>Applied Papers</strong>:</p>
+<ul>
+<li><p>Argyle, Lisa P., Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, and David Wingate. 2023. <a href="https://doi.org/10.1017/pan.2023.2">“Out of One, Many: Using Language Models to Simulate Human Samples.”</a> Political Analysis 31(3): 337-351.</p></li>
+<li><p>Bisbee, James, Joshua D. Clinton, Cassy Dorff, Brenton Kenkel, and Jennifer M. Larson. 2024. <a href="https://doi.org/10.1017/pan.2024.5">“Synthetic Replacements for Human Survey Data? The Perils of Large Language Models.”</a> Political Analysis 32(4): 401-416.</p></li>
+<li><p>Ashokkumar, Ashwini, Luke Hewitt, Isaias Ghezae, and Robb Willer. 2026. <a href="https://doi.org/10.1038/s41586-026-10742-x">“Large language models can predict the results of social science experiments.”</a> Nature 656: 115-122.</p></li>
+</ul>
+<p><strong>Optional Readings</strong>:</p>
+<ul>
+<li><p>von der Heyde, Leah, Anna-Carolina Haensch, and Alexander Wenz. 2026. <a href="https://doi.org/10.1177/08944393251337014">“Vox Populi, Vox AI? Using Large Language Models to Estimate German Vote Choice.”</a> Social Science Computer Review 44(3): 549-571.</p></li>
+<li><p>Peng, Tianyi, et al.&nbsp;2026. <a href="https://doi.org/10.1126/sciadv.aeh8260">“Digital twins are funhouse mirrors: Five systematic distortions.”</a> Science Advances 12(36).</p></li>
+</ul>
+</section>
+<section id="week-12-persuasion-and-attitudes-april-14-and-april-19" class="level3">
+<h3 class="anchored" data-anchor-id="week-12-persuasion-and-attitudes-april-14-and-april-19">Week 12: Persuasion and Attitudes (April 14 and April 19)</h3>
+<p><strong>Wednesday, April 14 - Lecture:</strong> Persuasion, attitudes, and misinformation in conversations with AI.</p>
+<p><strong>Monday, April 19 - Readings:</strong> Student presentations and discussion of the applied papers.</p>
+<p><strong>Applied Papers</strong>:</p>
+<ul>
+<li><p>Velez, Yamil R., Julian Nikolovski, and Joshua L. Kalla. 2026. <a href="https://arxiv.org/abs/2611.36730">“Eight weeks of stealth AI persuasion has little effect on political views: A field experiment.”</a> arXiv preprint.</p></li>
+<li><p>Costello, Thomas H., Gordon Pennycook, and David G. Rand. 2024. <a href="https://doi.org/10.1126/science.adq1814">“Durably reducing conspiracy beliefs through dialogues with AI.”</a> Science 385(6714). Read it together with the <a href="https://doi.org/10.1126/science.aem1178">2026 erratum</a>.</p></li>
+<li><p>Vallejo Vera, Sebastián, Tiago Ventura, Ernesto Calvo, Paula Clerici, and Christian Arnold. 2026. <a href="https://venturatiago.com/files/llm_memory_ideology.pdf">“Memory and Ideological Bias in Conversations With Large Language Models: Experimental Evidence Across Four Countries.”</a> Pre-analysis plan.</p></li>
+</ul>
+<p><strong>Optional Readings</strong>:</p>
+<ul>
+<li>Williams-Ceci, Sterling, et al.&nbsp;2026. <a href="https://doi.org/10.1126/sciadv.adw5578">“Biased AI writing assistants shift users’ attitudes on societal issues.”</a> Science Advances 12(11).</li>
+</ul>
+</section>
+<section id="week-13-agents-in-research-april-21-and-april-26" class="level3">
+<h3 class="anchored" data-anchor-id="week-13-agents-in-research-april-21-and-april-26">Week 13: Agents in Research (April 21 and April 26)</h3>
+<p><strong>Wednesday, April 21 - Lecture + In-class Quiz:</strong> Agents in the research process: uses, failures, and accountability. <strong>We will start the class with the in-class quiz.</strong></p>
+<p><strong>Monday, April 26 - Readings + Coding:</strong> Student presentations and discussion of the applied papers. Coding: using an agent in a small research task.</p>
+<p><strong>Required Readings (Not for student presentation)</strong>:</p>
+<ul>
+<li>Hall, Andy. 2026. <a href="https://freesystems.substack.com/p/the-100x-research-institution">“The 100x Research Institution.”</a> Free Systems (Substack).</li>
+</ul>
+<p><strong>Applied Papers</strong>:</p>
+<ul>
+<li><p>Xu, Yiqing, and Leo Yang Yang. 2026. <a href="https://arxiv.org/abs/2602.16733">“Scaling Reproducibility: An AI-Assisted Workflow for Large-Scale Replication and Reanalysis.”</a> arXiv preprint.</p></li>
+<li><p>Westwood, Sean J. 2025. <a href="https://doi.org/10.1073/pnas.2518075122">“The potential existential threat of large language models to online survey research.”</a> Proceedings of the National Academy of Sciences 122(47).</p></li>
+<li><p>Brodeur, Abel, et al.&nbsp;2026. <a href="https://doi.org/10.1073/pnas.2524747123">“AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science.”</a> Proceedings of the National Academy of Sciences 123(22). Read it together with the <a href="https://doi.org/10.1073/pnas.2621051123">2026 correction</a>.</p></li>
+</ul>
+<p><strong>Optional Readings</strong>:</p>
+<ul>
+<li><p>Messing, Solomon, and Joshua A. Tucker. 2026. <a href="https://www.brookings.edu/articles/the-train-has-left-the-station-agentic-ai-and-the-future-of-social-science-research/">“The train has left the station: Agentic AI and the future of social science research.”</a> Brookings.</p></li>
+<li><p>Asher, Samuel G. Z., et al.&nbsp;2026. <a href="https://www.andrewcwmyers.com/asher_et_al_LLM_sycophancy.pdf">“Do Claude Code and Codex P-Hack? Sycophancy and Statistical Analysis in Large Language Models.”</a> Working paper.</p></li>
+</ul>
+</section>
+<section id="week-14-final-project-preparation-and-presentations-april-28-and-may-3" class="level3">
+<h3 class="anchored" data-anchor-id="week-14-final-project-preparation-and-presentations-april-28-and-may-3">Week 14: Final Project Preparation and Presentations (April 28 and May 3)</h3>
+<p><strong>Wednesday, April 28 - Project Preparation:</strong> Free class for project preparation, and meetings with me.</p>
+<p><strong>Monday, May 3 - Presentations:</strong> Final project (AI Eval) presentations.</p>
+</section>
+</section>
+<section id="course-requirements" class="level2">
+<h2 class="anchored" data-anchor-id="course-requirements">Course Requirements</h2>
+<table class="table">
+<thead>
+<tr class="header">
+<th><strong>Assignment</strong></th>
+<th style="text-align: center;"><strong>Percentage of Grade</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Participation</td>
+<td style="text-align: center;">10%</td>
+</tr>
+<tr class="even">
+<td>Quizzes on Readings</td>
+<td style="text-align: center;">20%</td>
+</tr>
+<tr class="odd">
+<td>Midterm</td>
+<td style="text-align: center;">20%</td>
+</tr>
+<tr class="even">
+<td>Student Presentation</td>
+<td style="text-align: center;">20%</td>
+</tr>
+<tr class="odd">
+<td>Final Project (AI Eval)</td>
+<td style="text-align: center;">30%</td>
+</tr>
+</tbody>
+</table>
+<section id="participation-10" class="level3">
+<h3 class="anchored" data-anchor-id="participation-10">Participation (10%)</h3>
+<p>Your performance in the following aspects will be considered when assessing this part of your grade:</p>
+<ul>
+<li><p>Doing the assigned readings, and engaging in the in-class discussion.</p></li>
+<li><p>Active involvement during class sessions, including the coding meetings and the in-class exercises.</p></li>
+<li><p>Asking and answering questions on slack, sharing interesting materials, and anything that provides healthy contributions to the course.</p></li>
+</ul>
+</section>
+<section id="quizzes-20" class="level3">
+<h3 class="anchored" data-anchor-id="quizzes-20">Quizzes (20%)</h3>
+<p>Three short in-class, pen-and-paper quizzes will be given during the semester, one before the midterm and two after the midterm. These quizzes are designed to help students check their understanding of core concepts and of the readings, including all the applied papers assigned before the quiz. Quizzes may include short conceptual questions, interpretation exercises, or simple applications of methods discussed in class. If you need to miss a quiz, please contact me as soon as reasonably possible. You will be given an opportunity to make up the quiz. A quiz missed without an excused absence cannot be made up.</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Quiz</th>
+<th style="text-align: center;">Date</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">No.&nbsp;1</td>
+<td style="text-align: center;">Monday, February 8 (Week 4)</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">No.&nbsp;2</td>
+<td style="text-align: center;">Wednesday, March 31 (Week 10)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">No.&nbsp;3</td>
+<td style="text-align: center;">Wednesday, April 21 (Week 13)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="midterm-20" class="level3">
+<h3 class="anchored" data-anchor-id="midterm-20">Midterm (20%)</h3>
+<p>A midterm will be held at the end of the theoretical block of the course. The midterm will be in class on Monday, February 22 (Week 6), and it will cover all the concepts we have seen in class up to the lecture before the exam. This is an in-class exam, no internet access will be allowed for the exam.</p>
+</section>
+<section id="student-presentation-20" class="level3">
+<h3 class="anchored" data-anchor-id="student-presentation-20">Student Presentation (20%)</h3>
+<p>On the first day of class (EOD), you will pick <strong>one paper</strong> from the applied papers listed in the weekly schedule. You should sign up for your paper in <a href="https://docs.google.com/spreadsheets/d/1CiV1mG9JD1NOVf1MjFMeqGUAidWP72TH/edit?gid=458953488#gid=458953488">this spreadsheet</a>. The presentations will happen in the second meeting of the week in which the paper is assigned. For the papers that were not selected, I will briefly talk about them in the prior lecture.</p>
+<p><strong>Note:</strong> I want at least one presentation per week, so I might re-arrange you if needed.</p>
+<p><strong>As a presenter</strong>, you have to prepare a quick 10 minutes presentation of the paper. Your presentation should focus on the <strong>methods</strong>. In particular, I want you to cover:</p>
+<ul>
+<li><p>Research question: one slide, very quick.</p></li>
+<li><p>Data: which data the authors use, and how they collected it.</p></li>
+<li><p>Methods: how the authors use generative AI in the paper. Which models do they use, and for what? Walk us through every step. Which decisions did the authors have to make to get these methods to work, and how did they check the results?</p></li>
+<li><p>Results: what do the authors learn?</p></li>
+<li><p><strong>Questions for discussion:</strong> Bring at least three questions about the paper you presented for class discussion. This is very important, do not forget it.</p></li>
+</ul>
+<p><strong>I DO NOT want a literature review.</strong> The theory and the literature review of these papers are less relevant for us. Spend your 10 minutes on the data and the methods.</p>
+</section>
+<section id="final-project-ai-eval-30" class="level3">
+<h3 class="anchored" data-anchor-id="final-project-ai-eval-30">Final Project: AI Eval (30%)</h3>
+<p>This class is designed to provide students the tools to understand and use generative AI in policy and research. In this sense, one of the goals is for you to learn how to evaluate AI models by yourself. For this reason, a considerable part of your grade will come from a project in which you will design, run, and present your own <strong>AI Eval</strong>, <em>applying concepts learned throughout the course</em>.</p>
+<p>An AI Eval is a test to understand how AI models behave. You ask a model, or several models, to respond to a set of prompts, and you measure their responses. The most well-known AI Evals are what the industry calls “benchmark tests”. A benchmark works as a standardized exam: a set of questions with known answers, the same for every model, and a score at the end. <strong>This is not what I want you to do here.</strong> I want you to create your own test, examining a question you are interested in, and using a measure you consider appropriate to answer this question. One example is the <a href="https://www.dictatoreval.org/">Dictatorship Eval</a>, created by Andy Hall, which tests how models respond to the specific terrain of political power, from explicit authoritarian requests to their subtler variants.</p>
+<p>The idea for this project comes from two classes on AI Evals, one by <a href="https://freesystems.substack.com/p/an-army-of-citizens-building-evals">Andy Hall</a> at Stanford, and the other by <a href="https://ddimmery.com/posts/ai-eval-class/">Drew Dimmery</a> at the Hertie School. I want you to read <a href="https://freesystems.substack.com/p/an-army-of-citizens-building-evals">Andy Hall’s blogpost</a> before you start working on your project. There you will see several examples of AI Evals built by undergraduate students, most of them on topics they care about. One student tested what the models know about the 2026 presidential election in Brazil. Others tested if the models change their moral positions when you frame the same dilemma in different ways, or if the models apply the same rules when you ask about different social groups.</p>
+<p>In your project, I want you to cover:</p>
+<ul>
+<li><p>Research question: what do you want to learn about these models, and who should care about the answer?</p></li>
+<li><p>Prompts: what do you plan to ask the models? Walk us through how you wrote your prompts, and what changes from one prompt to the other.</p></li>
+<li><p>Models: which models do you test, and why?</p></li>
+<li><p>Measure: how do you measure the responses, and why is this measure appropriate for your question? You can code the responses by hand, or use another model to code them. If you use a model, you need to validate a sample by hand, as we will see in class.</p></li>
+<li><p>Results: what do you learn from your AI Eval?</p></li>
+<li><p>Limitations: what can your AI Eval not tell us?</p></li>
+</ul>
+<p>The project is composed of three parts:</p>
+<ul>
+<li>a one-page project proposal (which will be discussed in class, and approved by me)</li>
+<li>an in-class presentation,</li>
+<li>a 10-page project report.</li>
+</ul>
+<p>Due dates and breakdowns for the project are as follows:</p>
+<table class="table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 27%">
+<col style="width: 22%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Requirement</strong></th>
+<th><strong>Due</strong></th>
+<th><strong>Length</strong></th>
+<th><strong>Percentage</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project Proposal</td>
+<td>March 17 (Week 8)</td>
+<td>1 page</td>
+<td>5%</td>
+</tr>
+<tr class="even">
+<td>Presentation</td>
+<td>May 3 (Week 14)</td>
+<td>10-15 minutes</td>
+<td>10%</td>
+</tr>
+<tr class="odd">
+<td>Project Report</td>
+<td>Finals week</td>
+<td>10 pages</td>
+<td>15%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Project proposal and in-class exercise</strong></p>
+<p>We will use our class on Wednesday, March 17 (Week 8) to discuss your proposals. I will explain the activity in class. This is what you need to know for now:</p>
+<ul>
+<li><p>Before class, <strong>each student</strong> submits a one-page description of their AI Eval. In one page, tell me your question, a few examples of your prompts, the models you want to test, and your measure.</p></li>
+<li><p>In class, you will have to present your idea, and we will do an in-class activity. The goal is for you to get feedback on your idea, and to learn about the ideas of your colleagues. Then, you will have to form pairs to work together on an AI Eval.</p></li>
+<li><p>By the end of the day (EOD), you need to inform me who you will work with, and which proposal you will work on. <strong>You must work in pairs.</strong> You can pick one of the proposals presented in class, or a modified version of it.</p></li>
+<li><p>I will give 50 dollars to each pair to run some initial tests of your AI Eval.</p></li>
+</ul>
+<p><strong>Important notes about the final project</strong></p>
+<ul>
+<li><p>The final project <strong>MUST</strong> be an original AI Eval, with your own question, your own prompts, and your own measure. This is your main requirement. If you just run a benchmark that already exists, you will not get credit for it.</p></li>
+<li><p>You must work in pairs for the presentation and the report.</p></li>
+<li><p>You can use AI agents to help you write the code. <strong>You cannot use AI to write the report.</strong> The text of the report must be written by you and your partner. I will not grade your code. I will grade your question, your measure, and how you interpret the results.</p></li>
+<li><p>If you want to collect data from people for your project, talk to me.</p></li>
+<li><p>For the presentation, you will have 10-15 minutes on Monday, May 3 to present your project.</p></li>
+<li><p><strong>Take the final project seriously</strong>. After you graduate, in any path you take, you will need to show concrete examples of your portfolio. This is a good opportunity to start building one.</p></li>
+</ul>
+<p><strong>Submission of the Final Project</strong></p>
+<p>The final output of the project has two parts:</p>
+<ul>
+<li><p>Your in-class presentation</p></li>
+<li><p>A final 10-page report (I will share a template later in the semester). Add the full list of your prompts as an appendix. The appendix does not count for the 10 pages.</p></li>
+</ul>
+<p>You do not need to submit your code.</p>
+</section>
+<section id="grading" class="level3">
+<h3 class="anchored" data-anchor-id="grading">Grading</h3>
+<p>Course grades will be determined according to the following scale:</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Letter</th>
+<th>Range</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>95% – 100%</td>
+</tr>
+<tr class="even">
+<td>A-</td>
+<td>90% – 94%</td>
+</tr>
+<tr class="odd">
+<td>B+</td>
+<td>87% – 89%</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>84% – 86%</td>
+</tr>
+<tr class="odd">
+<td>B-</td>
+<td>80% – 83%</td>
+</tr>
+<tr class="even">
+<td>C+</td>
+<td>77% – 79%</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>73% – 76%</td>
+</tr>
+<tr class="even">
+<td>C-</td>
+<td>70% – 72%</td>
+</tr>
+<tr class="odd">
+<td>D+</td>
+<td>67% – 69%</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>60% – 66%</td>
+</tr>
+<tr class="odd">
+<td>F</td>
+<td>&lt; 60%</td>
+</tr>
+</tbody>
+</table>
+<p>Final scores are rounded to the nearest whole number.</p>
+<p><strong>Grades may be curved if there are no students receiving A’s on the non-curved grading scale.</strong></p>
+<p><strong>Late assignments will be penalized a letter grade per day.</strong></p>
+</section>
+<section id="communication" class="level3">
+<h3 class="anchored" data-anchor-id="communication">Communication</h3>
+<ul>
+<li><p>Class-relevant and/or coding-related questions, <strong><code>Slack</code> is the preferred method of communication</strong>. Please use the general or the relevant channel for these questions.</p></li>
+<li><p>For private questions concerning the class, email is the preferred method of communication. All email messages must originate from your Georgetown University email account(s). <strong><em>Please email the professor directly rather than through the Canvas messaging system.</em></strong></p></li>
+<li><p>I will try my best to respond to all emails/slack questions <strong><em>within 24 hours</em></strong> of being sent during a weekday. <strong><em>I will not respond to emails/slack sent late Friday (after 5:00 pm) or during the weekend until Monday (9:00 am)</em></strong>. Please plan accordingly if you have questions regarding current or upcoming assignments.</p></li>
+<li><p>Only reach out to me regarding a technical question, error, or issue after you made a good faith effort to debug/isolate your problem prior to reaching out. Learning how to search for help online is an important skill for data scientists.</p></li>
+</ul>
+</section>
+</section>
+<section id="electronic-devices" class="level2">
+<h2 class="anchored" data-anchor-id="electronic-devices">Electronic Devices</h2>
+<p>Our classes will be split between lecturing and coding exercises. During the <strong>lecturing time</strong>, the use of laptops, tablets, or other mobile devices is <strong>NOT</strong> permitted. If you have an urge to search for something during the lecture, you are free to quickly check on your laptop. This must be a quick check, no more than 5 minutes. When we are going over coding, you are free to open your laptops to work through our in-class examples. Audio and video recording is not allowed unless prior approval is given by the professor. Please mute all electronic devices during class.</p>
+</section>
+<section id="georgetown-policies" class="level2">
+<h2 class="anchored" data-anchor-id="georgetown-policies">Georgetown Policies</h2>
+<section id="disability" class="level3">
+<h3 class="anchored" data-anchor-id="disability">Disability</h3>
+<p>If you believe you have a disability, then you should contact the Academic Resource Center (arc@georgetown.edu) for further information. The Center is located in the Leavey Center, Suite 335 (202-687-8354). The Academic Resource Center is the campus office responsible for reviewing documentation provided by students with disabilities and for determining reasonable accommodations in accordance with the Americans with Disabilities Act (ADA) and University policies. For more information, go to http://academicsupport.georgetown.edu/disability/</p>
+</section>
+<section id="important-academic-policies-and-academic-integrity" class="level3">
+<h3 class="anchored" data-anchor-id="important-academic-policies-and-academic-integrity">Important Academic Policies and Academic Integrity</h3>
+<p>McCourt School students are expected to uphold the academic policies set forth by Georgetown University and the Graduate School of Arts and Sciences. Students should therefore familiarize themselves with all the rules, regulations, and procedures relevant to their pursuit of a Graduate School degree. The policies are located at: http://grad.georgetown.edu/academics/policies/</p>
+<p>Applied to this course, I encourage you to discuss your ideas with your colleagues. In your written assignments, you should cite the sources you use.</p>
+<section id="generative-ai-policy" class="level4">
+<h4 class="anchored" data-anchor-id="generative-ai-policy">Generative AI Policy</h4>
+<p>Generative AI is revolutionizing the world we live in. Education and research are two of the areas where its impact can be most profound. This is a moving target, and universities and educators are iteratively adjusting their practices to achieve two main goals: continue to provide a high-quality education and, at the same time, prepare students to be productive and take the best of the productivity gains brought by AI.</p>
+<p>Georgetown has recently published a set of principles for the use of artificial intelligence. Please read them <a href="https://georgetown.app.box.com/s/6bop9nqkmvntjfaggabjo2f9zg5sq4hc">here</a>.</p>
+<p>The most important of these principles, in my view, is the idea of <strong>seeking productive friction</strong>. Learning requires cognitive effort and friction. You can outsource most of your learning to Generative AI. This means AI will solve tasks for you, but you are not learning, and are not growing as a person and as a professional. Friction is a key part of learning. Try hard before outsourcing your learning to AI. This will make learning stick with you.</p>
+<p>The recent years of AI evolution, particularly the development of powerful AI Agents, have led me to modify how I design my courses. In concrete terms, this means the class will have more in-class, pen-and-paper activities (quizzes and midterm). For the final project, you can use AI to help you write the code and run your AI Eval, but AI cannot write your report. Particularly in this class, in which you will learn how to use AI, I will actually incentivize you to play around with agents and try to understand the papers we read.</p>
+<p>For the in-class presentations and the project presentation, you can also use AI to support your learning. However, I will ask questions about the papers, and if you do not know how to answer them, you will lose points in the presentation.</p>
+</section>
+</section>
+<section id="statement-on-sexual-misconduct" class="level3">
+<h3 class="anchored" data-anchor-id="statement-on-sexual-misconduct">Statement on Sexual Misconduct</h3>
+<p>Georgetown University and its faculty are committed to supporting survivors and those impacted by sexual misconduct, which includes sexual assault, sexual harassment, relationship violence, and stalking. Georgetown requires faculty members, unless otherwise designated as confidential, to report all disclosures of sexual misconduct to the University Title IX Coordinator or a Deputy Title IX Coordinator. If you disclose an incident of sexual misconduct to a professor in or outside of the classroom (with the exception of disclosures in papers), that faculty member must report the incident to the Title IX Coordinator, or Deputy Title IX Coordinator. The coordinator will, in turn, reach out to the student to provide support, resources, and the option to meet. [Please note that the student is not required to meet with the Title IX coordinator.]. More information about reporting options and resources can be found on the <a href="https://sexualassault.georgetown.edu/get-help/resourcecenter/">Sexual Misconduct Website</a>.</p>
+<p>If you would prefer to speak to someone confidentially, Georgetown has a number of fully confidential professional resources that can provide support and assistance. These resources include: Health Education Services for Sexual Assault Response and Prevention: confidential email: sarp[at]georgetown.edu</p>
+<p>Counseling and Psychiatric Services (CAPS): 202.687.6985 or after hours, call (833) 960-3006 to reach Fonemed, a telehealth service; individuals may ask for the on-call CAPS clinician</p>
+<p>More information about reporting options and resources can be found on the <a href="https://sexualassault.georgetown.edu/get-help/resourcecenter/">Sexual Misconduct Website</a>.</p>
+</section>
+<section id="provosts-policy-on-religious-observances" class="level3">
+<h3 class="anchored" data-anchor-id="provosts-policy-on-religious-observances">Provost’s Policy on Religious Observances</h3>
+<p>Georgetown University promotes respect for all religions. Any student who is unable to attend classes or to participate in any examination, presentation, or assignment on a given day because of the observance of a major religious holiday or related travel shall be excused and provided with the opportunity to make up, without unreasonable burden, any work that has been missed for this reason and shall not in any other way be penalized for the absence or rescheduled work. Students will remain responsible for all assigned work. Students should notify professors in writing at the beginning of the semester of religious observances that conflict with their classes. The Office of the Provost, in consultation with Campus Ministry and the Registrar, will publish, before classes begin for a given term, a list of major religious holidays likely to affect Georgetown students. The Provost and the Main Campus Executive Faculty encourage faculty to accommodate students whose bona fide religious observances in other ways impede normal participation in a course. Students who cannot be accommodated should discuss the matter with an advising dean.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+</body></html>

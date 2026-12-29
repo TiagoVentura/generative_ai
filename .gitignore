@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+**/*.rds
+.DS_Store
+.env
+
+/.quarto/
+/readings/
+/data/

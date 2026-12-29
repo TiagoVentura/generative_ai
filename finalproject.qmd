@@ -1,0 +1,76 @@
+---
+title: "Instructions for the Final Project: AI Eval"
+subtitle: "McCourt School of Public Policy, Georgetown University"
+---
+
+## General Instructions
+
+This class is designed to provide students the tools to understand and use generative AI in policy and research. In this sense, one of the goals is for you to learn how to evaluate AI models by yourself. For this reason, a considerable part of your grade will come from a project in which you will design, run, and present your own **AI Eval**, *applying concepts learned throughout the course*.
+
+An AI Eval is a test to understand how AI models behave. You ask a model, or several models, to respond to a set of prompts, and you measure their responses. The most well-known AI Evals are what the industry calls "benchmark tests". A benchmark works as a standardized exam: a set of questions with known answers, the same for every model, and a score at the end. **This is not what I want you to do here.** I want you to create your own test, examining a question you are interested in, and using a measure you consider appropriate to answer this question. One example is the [Dictatorship Eval](https://www.dictatoreval.org/), created by Andy Hall, which tests how models respond to the specific terrain of political power, from explicit authoritarian requests to their subtler variants. 
+
+The idea for this project comes from two classes on AI Evals, one by [Andy Hall](https://freesystems.substack.com/p/an-army-of-citizens-building-evals) at Stanford, and the other by [Drew Dimmery](https://ddimmery.com/posts/ai-eval-class/) at the Hertie School. I want you to read [Andy Hall's blogpost](https://freesystems.substack.com/p/an-army-of-citizens-building-evals) before you start working on your project. There you will see several examples of AI Evals built by undergraduate students, most of them on topics they care about. One student tested what the models know about the 2026 presidential election in Brazil. Others tested if the models change their moral positions when you frame the same dilemma in different ways, or if the models apply the same rules when you ask about different social groups.
+
+In your project, I want you to cover:
+
+-   Research question: what do you want to learn about these models, and who should care about the answer?
+
+-   Prompts: what do you plan to ask the models? Walk us through how you wrote your prompts, and what changes from one prompt to the other.
+
+-   Models: which models do you test, and why?
+
+-   Measure: how do you measure the responses, and why is this measure appropriate for your question? You can code the responses by hand, or use another model to code them. If you use a model, you need to validate a sample by hand, as we will see in class.
+
+-   Results: what do you learn from your AI Eval?
+
+-   Limitations: what can your AI Eval not tell us?
+
+The project is composed of three parts:
+
+-   a one-page project proposal (which will be discussed in class, and approved by me)
+-   an in-class presentation,
+-   a 10-page project report.
+
+Due dates and breakdowns for the project are as follows:
+
+| **Requirement**  | **Due**           | **Length**    | **Percentage** |
+|------------------|-------------------|---------------|----------------|
+| Project Proposal | March 17 (Week 8) | 1 page        | 5%             |
+| Presentation     | May 3 (Week 14)   | 10-15 minutes | 10%            |
+| Project Report   | Finals week       | 10 pages      | 15%            |
+
+## Project proposal and in-class exercise
+
+We will use our class on Wednesday, March 17 (Week 8) to discuss your proposals. I will explain the activity in class. This is what you need to know for now:
+
+-   Before class, **each student** submits a one-page description of their AI Eval. In one page, tell me your question, a few examples of your prompts, the models you want to test, and your measure.
+
+-   In class, you will have to present your idea, and we will do an in-class activity. The goal is for you to get feedback on your idea, and to learn about the ideas of your colleagues. Then, you will have to form pairs to work together on an AI Eval.
+
+-   By the end of the day (EOD), you need to inform me who you will work with, and which proposal you will work on. **You must work in pairs.** You can pick one of the proposals presented in class, or a modified version of it.
+
+-   I will give 50 dollars to each pair to run some initial tests of your AI Eval.
+
+## Important notes about the final project
+
+-   The final project **MUST** be an original AI Eval, with your own question, your own prompts, and your own measure. This is your main requirement. If you just run a benchmark that already exists, you will not get credit for it.
+
+-   You must work in pairs for the presentation and the report.
+
+-   You can use AI agents to help you write the code. **You cannot use AI to write the report.** The text of the report must be written by you and your partner. I will not grade your code. I will grade your question, your measure, and how you interpret the results.
+
+-   If you want to collect data from people for your project, talk to me. 
+
+-   For the presentation, you will have 10-15 minutes on Monday, May 3 to present your project.
+
+-   **Take the final project seriously**. After you graduate, in any path you take, you will need to show concrete examples of your portfolio. This is a good opportunity to start building one.
+
+## Submission of the Final Project
+
+The final output of the project has two parts:
+
+-   Your in-class presentation
+
+-   A final 10-page report (I will share a template later in the semester). Add the full list of your prompts as an appendix. The appendix does not count for the 10 pages.
+
+You do not need to submit your code.

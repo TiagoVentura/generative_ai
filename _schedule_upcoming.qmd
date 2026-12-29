@@ -1,0 +1,199 @@
+<!--
+Weeks not yet posted. This file starts with an underscore, so Quarto does not render it.
+To post a week:
+  1. move its block from here to the end of schedule.qmd
+  2. replace "(to be posted)" with a link to the deck or the notebook,
+     e.g. [Week 2 - Neural Networks](/slides/week_02_neural_networks.html)
+     (decks go in slides/, notebooks go in code/)
+  3. run `quarto render`
+-->
+
+## Week 2: Neural Networks and Word Embeddings
+
+**Monday, January 25**
+
+-   **Topics:** Introduction to Neural Networks.
+
+-   **Lecture:** Week 2 (to be posted)
+
+**Wednesday, January 27**
+
+-   **Topics:** Representing words as numbers: Bag of Words and Embeddings
+
+-   **Lecture:** Week 2 (to be posted)
+
+## Week 3: Transformers and AI Evaluation
+
+**Monday, February 1**
+
+-   **Topics:** Tokens, attention, and the transformer architecture.
+
+-   **Lecture:** Week 3 (to be posted)
+
+**Wednesday, February 3**
+
+-   **Topics:** Limitations of LLMs: AI evaluation.
+
+-   **Lecture:** Week 3 (to be posted)
+
+## Week 4: Training Large Language Models: Pre-training and Post-training
+
+**Monday, February 8**
+
+-   **Topics:** Pre-training: data, next-word prediction, and costs.
+
+-   **In-class Quiz** at the beginning of the class
+
+-   **Lecture:** Week 4 (to be posted)
+
+**Wednesday, February 10**
+
+-   **Topics:** Post-training: instruction tuning, learning from human feedback, and reasoning models.
+
+-   **Lecture:** Week 4 (to be posted)
+
+## Week 5: Alignment and AI Agents
+
+**Tuesday, February 16**
+
+-   **Topics:** Alignment: values, sycophancy, and safety.
+
+-   **Lecture:** Week 5 (to be posted)
+
+**Wednesday, February 17**
+
+-   **Topics:** AI Agents: models, tools, loops, and memory.
+
+-   **Lecture:** Week 5 (to be posted)
+
+## Week 6: Midterm and Introduction to Programming
+
+**Monday, February 22**
+
+-   **Midterm:** In-class midterm covering the theoretical block (Weeks 1-5).
+
+**Wednesday, February 24**
+
+-   **Topics:** Introduction to notebooks, and running your first code. A bit of terminal. No previous experience needed. I will provide the notebooks for all the coding meetings.
+
+-   **Coding Materials:** Week 6 (to be posted)
+
+## Spring Break (March 1-5)
+
+## Week 7: Working with LLMs through APIs
+
+**Monday, March 8**
+
+-   **Topics:** What APIs are, and how to get data from them.
+
+-   **Coding Materials:** Week 7 (to be posted)
+
+**Wednesday, March 10**
+
+-   **Topics:** Working with APIs: sending texts to a model, costs, and data privacy.
+
+-   **Coding Materials:** Week 7 (to be posted)
+
+## Week 8: Prompting and AI Evals
+
+**Monday, March 15**
+
+-   **Topics:** Prompting and structured outputs.
+
+-   **Coding Materials:** Week 8 (to be posted)
+
+**Wednesday, March 17**
+
+-   **Topics:** Final project proposals. Each student will submit a one-page description of their AI Eval before class, and we will use this class to discuss your ideas. See the [final project page](finalproject.qmd).
+
+## Week 9: Classification and Ideological Scaling with LLMs
+
+**Monday, March 22**
+
+-   **Topics:** Text annotation with LLMs, validation, and ideological scaling.
+
+-   **Lecture:** Week 9 (to be posted)
+
+**Wednesday, March 24**
+
+-   **Topics:** Student presentations and discussion of the applied papers. Coding: using LLMs to label and scale texts.
+
+-   **Coding Materials:** Week 9 (to be posted)
+
+-   **Presentations:** [list of papers and sign-up sheet](presentations.qmd)
+
+## Week 10: Surveys with AI: Tailored Experiments, AI Conversations, and Open-Ended Responses
+
+**Wednesday, March 31**
+
+-   **Topics:** Surveys with AI: tailored experiments, AI interviewers, and open-ended responses.
+
+-   **In-class Quiz** at the beginning of the class
+
+-   **Lecture:** Week 10 (to be posted)
+
+**Monday, April 5**
+
+-   **Topics:** Student presentations and discussion of the applied papers. Coding: using LLMs to analyze open-ended responses.
+
+-   **Coding Materials:** Week 10 (to be posted)
+
+-   **Presentations:** [list of papers and sign-up sheet](presentations.qmd)
+
+## Week 11: Synthetic Data
+
+**Wednesday, April 7**
+
+-   **Topics:** Synthetic data: silicon samples, algorithmic fidelity, and their limits.
+
+-   **Lecture:** Week 11 (to be posted)
+
+**Monday, April 12**
+
+-   **Topics:** Student presentations and discussion of the applied papers. Coding: simulating survey respondents and comparing them with real data.
+
+-   **Coding Materials:** Week 11 (to be posted)
+
+-   **Presentations:** [list of papers and sign-up sheet](presentations.qmd)
+
+## Week 12: Persuasion and Attitudes
+
+**Wednesday, April 14**
+
+-   **Topics:** Persuasion, attitudes, and misinformation in conversations with AI.
+
+-   **Lecture:** Week 12 (to be posted)
+
+**Monday, April 19**
+
+-   **Topics:** Student presentations and discussion of the applied papers.
+
+-   **Presentations:** [list of papers and sign-up sheet](presentations.qmd)
+
+## Week 13: Agents in Research
+
+**Wednesday, April 21**
+
+-   **Topics:** Agents in the research process: uses, failures, and accountability.
+
+-   **In-class Quiz** at the beginning of the class
+
+-   **Lecture:** Week 13 (to be posted)
+
+**Monday, April 26**
+
+-   **Topics:** Student presentations and discussion of the applied papers. Coding: using an agent in a small research task.
+
+-   **Coding Materials:** Week 13 (to be posted)
+
+-   **Presentations:** [list of papers and sign-up sheet](presentations.qmd)
+
+## Week 14: Final Project Preparation and Presentations
+
+**Wednesday, April 28**
+
+-   **Topics:** Free class for project preparation, and meetings with me.
+
+**Monday, May 3**
+
+-   **Topics:** Final project (AI Eval) presentations.

@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+  pre-render: _sync_syllabus.R
+  resources:
+    - syllabus_generative_ai.pdf
+
+website:
+  title: "Generative AI"
+  favicon: logo_gtown.png
+  navbar:
+    logo: logo_gtown.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: schedule.qmd
+        text: Weekly Materials
+      - href: presentations.qmd
+        text: Presentations
+      - href: finalproject.qmd
+        text: Final Project
+
+format:
+  html:
+    theme:
+      - cosmo        # base Bootswatch theme
+      - style.scss   # your overrides in SCSS
+    toc: true
+
+editor: visual

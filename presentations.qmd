@@ -1,0 +1,37 @@
+---
+title: "Paper Presentations"
+subtitle: "McCourt School of Public Policy, Georgetown University"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## How it works
+
+On the first day of class (EOD), you will pick **one paper** from the list below. The presentations will happen in the second meeting of the week in which the paper is assigned. Each paper can be picked by only one student, so first come, first served. I want at least one presentation per week, so I might re-arrange you if needed.
+
+As a presenter, you have to prepare a quick 10 minutes presentation of the paper, focused on the **methods**, and bring at least three questions for class discussion. Check the [syllabus](syllabus.qmd#student-presentation-20) for what I expect from your presentation.
+
+**Everyone must read all the papers**, including the ones you are not presenting. The quizzes will cover them.
+
+## Sign-up sheet
+
+[**Open the sign-up sheet**](https://docs.google.com/spreadsheets/d/1CiV1mG9JD1NOVf1MjFMeqGUAidWP72TH/edit?gid=458953488#gid=458953488)
+
+Add your full name next to the paper you pick.
+
+## Papers
+
+```{r}
+library(tidyverse)
+
+papers <- read_csv("presentation_papers.csv", show_col_types = FALSE) |>
+  mutate(
+    Paper = if_else(is.na(link), paper, str_c("[", paper, "](", link, ")")),
+    Week = str_c("Week ", week, ": ", topic)
+  ) |>
+  select(Date = presentation_date, Week, Paper)
+
+knitr::kable(papers)
+```

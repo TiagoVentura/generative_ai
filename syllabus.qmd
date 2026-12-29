@@ -1,0 +1,545 @@
+---
+title: "Syllabus: Generative AI for Applied Research"
+subtitle: "McCourt School of Public Policy, Georgetown University"
+format: html
+---
+
+[**Download a PDF Version here**](syllabus_generative_ai.pdf)
+
+
+## Course Description
+
+Generative AI, mostly via large language models (LLMs), is now deployed widely in many scientific research fields. Applications cover classifying open-ended survey responses at scale, simulating populations of synthetic respondents, scaling political texts on ideological dimensions, designing tailored survey instruments, understanding aspects of the human-like behavior of models, studying how interactions with models shape social and political attitudes, and, most recently, using agentic systems to perform end-to-end research pipelines. This research is interdisciplinary, cutting across fields like economics, information science, cognitive psychology, political science, public policy, and, of course, computer science. The goal of this course is to teach you about generative AI tools and their practical use cases. And we will do this by learning from how they have been deployed in scientific research. The class is built around a simple premise: a deep understanding of how interdisciplinary research is using generative AI today is the best preparation for you to learn how to use it in the research or analytics jobs you will get when you leave Georgetown.
+
+The course is organized around three building blocks: theory, programming and application. The first covers how LLMs work (neural networks, word embeddings, the transformer architecture, pre-training, post-training procedures such as instruction tuning and reinforcement learning from human feedback (RLHF), alignment, and AI agents), with as little math as possible; the second block will teach you the basics of using pre-trained models through APIs. This block is a short introduction to programming — no prior coding experience assumed — focused on querying APIs and working with their outputs. We will use either Python or R, and I will decide between the two in the first weeks of the semester, after getting to know the class. The third block surveys applications, working through how applied researchers across fields are deploying these models. Agentic systems get particular attention. They are quickly changing how researchers code, prototype, and design studies, and I want to spend real time on them with you.
+
+This course has no formal prerequisites. Students with prior exposure to statistics — probability theory, hypothesis testing, regression — will more easily grasp the content. Similarly, prior exposure to programming and data science will help reduce your workload in the course. However, my goal is to make the content accessible for students without a prior background in statistics or programming.
+
+A note on what this course is not. This is not a computational linguistics class. The course will not cover processing raw text or training and fine-tuning machine learning models. All programming components of the course run through pre-trained models via APIs, so you'll write code that calls these models rather than build them from scratch.
+
+## Instructor
+
+[Professor Tiago Ventura](https://www.venturatiago.com/)
+
+-   Pronouns: He/Him
+-   Email: [tv186\@georgetown.edu](mailto:tv186@georgetown.edu)
+-   Lectures: Mondays and Wednesdays, [time]
+-   Office Hours: [day, time]
+
+## Our classes
+
+This class meets twice a week. The structure of our meetings changes across the three blocks of the course:
+
+-   **Theory (Weeks 1-5).** These meetings are lectures. I will cover the concepts with as little math as possible, and we will reserve the last part of every lecture for discussion.
+
+-   **Programming (Weeks 6-8).** Most meetings are hands-on. You will run, change, and explain code that I provide. No previous experience is needed. This block starts with the midterm, and ends with a class to discuss the proposals for your final project.
+
+-   **Applications (Weeks 9-13).** Each week has a single theme. The first meeting is a lecture. In the second meeting, students present the applied papers, we discuss them, and I will show how you can implement some of these applications with code. 
+
+**Student presentations:** Each student will present one of the applied papers listed in the weekly schedule. See the description of the presentations in the Course Requirements section below. **Everyone must read all the applied papers**, including the ones you are not presenting. This is important because the quizzes will cover these papers.
+
+## Required Materials
+
+**Readings**: We will rely primarily on the following textbook, which is freely available online:
+
+-   Daniel Jurafsky and James H. Martin. [Speech and Language Processing, 3rd Edition draft (August 2026).](https://web.stanford.edu/~jurafsky/slp3/) - \[SLP\]
+
+-   Weekly articles that are listed below in the weekly materials
+
+We will use the textbook in two different ways:
+
+-   **Chapter 1 is mandatory.** This chapter is a general introduction to how LLMs work, with very little math. We will read most of it, in parts, during the theory and programming blocks of the course. You will find these sections under **Required Readings** in the weekly schedule.
+
+-   **The other chapters are for in-depth coverage.** These chapters are relatively heavy on math and computer science concepts, and they are not mandatory. You will find them under **In-depth Coverage** in the weekly schedule. How much you read will depend on how much of the math behind LLMs you have the prerequisites for, and are interested in understanding.
+
+As I said, I will introduce you to the models and applications in general terms, without covering their mathematical foundations extensively. If you are interested in fully capturing these foundations, the in-depth chapters will be useful for you. Read as much as you can, and bring questions to class. I will do my best to answer them.
+
+## Course Infrastructure
+
+**Class Website**: A class website will be used throughout the course and should be checked on a regular basis for lecture materials and required readings.
+
+**Class Slack Channel**: The class also has a dedicated slack channel [link to be added]. The channel serves as an open forum to discuss, collaborate, pose problems/questions, and offer solutions. Students are encouraged to pose any questions they have there as this will provide me the means of answering the question so that all can see the response. If you're unfamiliar with Slack, please consult the following start-up tutorial (https://get.slack.help/hc/en-us/articles/218080037-Getting-started-for-new-members).
+
+## AI Coding Agents
+
+I suggest you sign up for an AI coding agent, such as Claude Code or Codex, so you can practice with the things I will show you in class. In a programming class, either on Generative AI or Computational Linguistics, I would expect you to write most code by yourself. This is an applied class, with no formal prerequisites, so I will encourage you to use agents to help you write code, speed up your learning, and be more productive. These tools require a paid subscription. Treat them as a textbook I am suggesting you acquire. Current AI plans provided by Georgetown still do not cover coding agents. This is not mandatory, and your grade does not depend on it, but it will be helpful for your final project.
+
+## Weekly Schedule & Readings
+
+### Week 1: Introduction and How Machines Learn (January 13 and January 20)
+
+**Wednesday, January 13 - Lecture:** Review of the syllabus and class organization.
+
+**Wednesday, January 20 - Lecture:** Introduction to Machine Learning: training, prediction, and evaluation.
+
+**Required Readings**:
+
+-   [\[SLP\] - Chapter 1, "Introduction", sections 1.1 and 1.2](https://web.stanford.edu/~jurafsky/slp3/1.pdf)
+
+-   James, Gareth, Daniela Witten, Trevor Hastie, Robert Tibshirani, and Jonathan Taylor. 2023. ["An Introduction to Statistical Learning: With Applications in Python."](https://www.statlearning.com/) Springer. Chapter 2.
+
+**In-depth Coverage**:
+
+-   [\[SLP\] - Chapter 4, "Logistic Regression and Text Classification"](https://web.stanford.edu/~jurafsky/slp3/4.pdf)
+
+**Additional Materials**:
+
+-   3Blue1Brown. 2024. ["Large Language Models explained briefly."](https://www.youtube.com/watch?v=LPZh9BOjkQs) Video, 8 minutes.
+
+### Week 2: Neural Networks and Word Embeddings (January 25 and January 27)
+
+**Monday, January 25 - Lecture:** Introduction to Neural Networks.
+
+**Wednesday, January 27 - Lecture:** Representing words as numbers: Bag of Words and Embeddings
+
+**Required Readings**:
+
+-   [\[SLP\] - Chapter 1, section 1.3](https://web.stanford.edu/~jurafsky/slp3/1.pdf)
+
+**In-depth Coverage**:
+
+-   [\[SLP\] - Chapter 6, "Neural Networks"](https://web.stanford.edu/~jurafsky/slp3/6.pdf)
+
+-   [\[SLP\] - Chapter 5, "Embeddings"](https://web.stanford.edu/~jurafsky/slp3/5.pdf)
+
+**Additional Materials**:
+
+-   Lin, Gechun, and Christopher Lucas. 2023. ["An Introduction to Neural Networks for the Social Sciences."](https://christopherlucas.org/files/PDFs/nn_chapter.pdf)
+
+-   Lee, Timothy B. 2024. ["Why the deep learning boom caught almost everyone by surprise."](https://www.understandingai.org/p/why-the-deep-learning-boom-caught) Understanding AI.
+
+-   Pavlus, John. 2024. ["How 'Embeddings' Encode What Words Mean — Sort Of."](https://www.quantamagazine.org/how-embeddings-encode-what-words-mean-sort-of-20240918/) Quanta Magazine.
+
+-   Amini, Alexander. 2026. ["MIT Introduction to Deep Learning | 6.S191."](https://www.youtube.com/watch?v=II4giR4vOOo) Video, 56 minutes.
+
+-   3Blue1Brown. 2017. ["But what is a neural network?"](https://www.youtube.com/watch?v=aircAruvnKk) Video, 19 minutes.
+
+-   3Blue1Brown. 2024. ["Large Language Models explained briefly."](https://www.youtube.com/watch?v=LPZh9BOjkQs&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=5) Video, 8 minutes.
+
+### Week 3: Transformers and AI Evaluation (February 1 and February 3)  
+
+**Monday, February 1 - Lecture:** Tokens, attention, and the transformer architecture.
+
+**Wednesday, February 3 - Lecture:** Limitations of LLMs: AI evaluation.
+
+**Required Readings**:
+
+-   [\[SLP\] - Chapter 1, section 1.9, and "Some Remaining Limitations" at the end of section 1.10](https://web.stanford.edu/~jurafsky/slp3/1.pdf)
+
+-   Wallach, Hanna, et al. 2025. ["Position: Evaluating Generative AI Systems Is a Social Science Measurement Challenge."](https://arxiv.org/abs/2502.00561) Proceedings of the 42nd International Conference on Machine Learning (ICML).
+
+-   Kapoor, Sayash, et al. 2026. ["Open-World Evaluations for Measuring Frontier AI Capabilities."](https://arxiv.org/abs/2605.20520) arXiv preprint.
+
+**In-depth Coverage**:
+
+-   [\[SLP\] - Chapter 7, "Transformers and Pretraining"](https://web.stanford.edu/~jurafsky/slp3/7.pdf)
+
+**Additional Materials**:
+
+-   Lee, Timothy B., and Sean Trott. 2023. ["Large language models, explained with a minimum of math and jargon."](https://www.understandingai.org/p/large-language-models-explained-with) Understanding AI.
+
+-   Alammar, Jay. 2018. ["The Illustrated Transformer."](https://jalammar.github.io/illustrated-transformer/)
+
+-   3Blue1Brown. 2024. ["Transformers, the tech behind LLMs."](https://www.youtube.com/watch?v=wjZofJX0v4M&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=6) Video, 27 minutes.
+
+### Week 4: Training Large Language Models: Pre-training and Post-training (February 8 and February 10)
+
+**Monday, February 8 - Lecture + In-class Quiz:** Pre-training: data, next-word prediction, and costs. **We will start the class with the in-class quiz.**
+
+**Wednesday, February 10 - Lecture:** Post-training: instruction tuning, learning from human feedback, and reasoning models.
+
+**Required Readings**:
+
+-   [\[SLP\] - Chapter 1, section 1.6](https://web.stanford.edu/~jurafsky/slp3/1.pdf)
+
+**In-depth Coverage**:
+
+-   [\[SLP\] - Chapter 7, section 7.7](https://web.stanford.edu/~jurafsky/slp3/7.pdf)
+
+-   [\[SLP\] - Chapter 8, "Post-training"](https://web.stanford.edu/~jurafsky/slp3/8.pdf)
+
+**Additional Materials**:
+
+-   Chiang, Ted. 2023. ["ChatGPT Is a Blurry JPEG of the Web."](https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web) The New Yorker.
+
+-   Lee, Timothy B. 2025. ["Reinforcement learning, explained with a minimum of math and jargon."](https://www.understandingai.org/p/reinforcement-learning-explained) Understanding AI.
+
+-   Dzieza, Josh. 2023. ["Inside the AI Factory."](https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots) The Verge.
+
+### Week 5: Alignment and AI Agents (February 16 and February 17)
+
+**Tuesday, February 16 - Lecture:** Alignment: values, sycophancy, and safety.
+
+**Wednesday, February 17 - Lecture:** AI Agents: models, tools, loops, and memory.
+
+**Required Readings**:
+
+-   [\[SLP\] - Chapter 1, sections 1.8, 1.10 and 1.11](https://web.stanford.edu/~jurafsky/slp3/1.pdf)
+
+-   Bai, Yuntao, et al. 2022. ["Constitutional AI: Harmlessness from AI Feedback."](https://arxiv.org/abs/2212.08073) arXiv preprint.
+
+-   Codreanu, Mihai, Alex Imas, Juan Mateos-Garcia, et al. 2026. ["AI in Science: Early Insights."](https://arxiv.org/abs/2609.28504) arXiv preprint.
+
+**In-depth Coverage**:
+
+-   [\[SLP\] - Chapter 8, sections 8.3 and 8.4](https://web.stanford.edu/~jurafsky/slp3/8.pdf)
+
+**Additional Materials**:
+
+-   Mitchell, Melanie. 2022. ["What Does It Mean to Align AI With Human Values?"](https://www.quantamagazine.org/what-does-it-mean-to-align-ai-with-human-values-20221213/) Quanta Magazine.
+
+-   Cheng, Myra, Cinoo Lee, Pranav Khadpe, Sunny Yu, Dyllan Han, and Dan Jurafsky. 2026. ["Sycophantic AI decreases prosocial intentions and promotes dependence."](https://doi.org/10.1126/science.aec8352) Science 391(6792).
+
+-   Bianchi, Federico, Mirac Suzgun, Giuseppe Attanasio, Paul Röttger, Dan Jurafsky, Tatsunori Hashimoto, and James Zou. 2024. ["Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions."](https://arxiv.org/abs/2309.07875) International Conference on Learning Representations (ICLR).
+
+-   Arnold, Christian, Ernesto Calvo, Guadalupe Gonzalez, Sebastián Vallejo Vera, and Tiago Ventura. 2026. ["Invisibilization as a Source of Probability Bias in Language Models."](https://arxiv.org/abs/2610.30785) arXiv preprint.
+
+### Week 6: Midterm and Introduction to Programming (February 22 and February 24)
+
+**Monday, February 22 - Midterm.** In-class midterm covering the theoretical block (Weeks 1-5).
+
+**Wednesday, February 24 - Coding:** Introduction to notebooks, and running your first code. A bit of terminal. No previous experience needed. I will provide the notebooks for all the coding meetings.
+
+### Spring Break (March 1-5)
+
+### Week 7: Working with LLMs through APIs (March 8 and March 10) 
+
+**Monday, March 8 - Coding:** What APIs are, and how to get data from them.
+
+**Wednesday, March 10 - Coding:** Working with APIs: sending texts to a model, costs, and data privacy.
+
+**Required Readings**:
+
+-   Bail, Chris. ["Application Programming Interfaces."](https://cbail.github.io/textasdata/apis/rmarkdown/Application_Programming_interfaces.html) The code is in R, so pay more attention to the concepts.
+
+-   Davidson, Thomas. 2024. ["Start Generating: Harnessing Generative Artificial Intelligence for Sociological Research."](https://doi.org/10.1177/23780231241259651) Socius 10.
+
+### Week 8: Prompting and AI Evals (March 15 and March 17)
+
+**Monday, March 15 - Coding:** Prompting and structured outputs.
+
+**Wednesday, March 17 - In-class Exercise:** Final project proposals. Each student will submit a one-page description of their AI Eval before class, and we will use this class to discuss your ideas. See the final project section below.
+
+**Required Readings**:
+
+-   [\[SLP\] - Chapter 1, section 1.7](https://web.stanford.edu/~jurafsky/slp3/1.pdf)
+
+-   Hall, Andy. 2026. ["An army of citizens building evals."](https://freesystems.substack.com/p/an-army-of-citizens-building-evals) Free Systems (Substack).
+
+-   Brown, Tom B., et al. 2020. ["Language Models are Few-Shot Learners."](https://proceedings.neurips.cc/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf) Advances in Neural Information Processing Systems 33.
+
+### Week 9: Classification and Ideological Scaling with LLMs (March 22 and March 24)
+
+**Monday, March 22 - Lecture:** Text annotation with LLMs, validation, and ideological scaling.
+
+**Wednesday, March 24 - Readings + Coding:** Student presentations and discussion of the applied papers. Coding: using LLMs to label and scale texts.
+
+**Applied Papers**:
+
+-   Rathje, Steve, Dan-Mircea Mirea, Ilia Sucholutsky, Raja Marjieh, Claire E. Robertson, and Jay J. Van Bavel. 2024. ["GPT is an effective tool for multilingual psychological text analysis."](https://doi.org/10.1073/pnas.2308950121) Proceedings of the National Academy of Sciences 121(34).
+
+-   Le Mens, Gaël, and Aina Gallego. 2025. ["Positioning Political Texts with Large Language Models by Asking and Averaging."](https://doi.org/10.1017/pan.2024.29) Political Analysis 33(3): 274-282.
+
+-   Wu, Patrick Y., Jonathan Nagler, Joshua A. Tucker, and Solomon Messing. 2023. ["Large Language Models Can Be Used to Estimate the Latent Positions of Politicians."](https://arxiv.org/abs/2303.12057) arXiv preprint.
+
+**Optional Readings**:
+
+-   Vallejo Vera, Sebastián, and Hunter Driggers. 2025. ["LLMs as annotators: the effect of party cues on labelling decisions by large language models."](https://doi.org/10.1057/s41599-025-05834-4) Humanities and Social Sciences Communications 12.
+
+-   Törnberg, Petter, and Juliana Chueri. 2025. ["Elite political incivility is rising across democracies."](https://arxiv.org/abs/2503.22411) arXiv preprint.
+
+### Week 10: Surveys with AI: Tailored Experiments, AI Conversations, and Open-Ended Responses (March 31 and April 5)
+
+**Wednesday, March 31 - Lecture + In-class Quiz:** Surveys with AI: tailored experiments, AI interviewers, and open-ended responses. **We will start the class with the in-class quiz.**
+
+**Monday, April 5 - Readings + Coding:** Student presentations and discussion of the applied papers. Coding: using LLMs to analyze open-ended responses.
+
+**Applied Papers**:
+
+-   Tailored experiments: Velez, Yamil Ricardo, and Patrick Liu. 2025. ["Confronting Core Issues: A Critical Assessment of Attitude Polarization Using Tailored Experiments."](https://doi.org/10.1017/S0003055424000819) American Political Science Review 119(2): 1036-1053.
+
+-   AI conversations: Barari, Soubhik, Jarret Angbazo, Natalie Wang, Leah Christian, Elizabeth Dean, Zoe Slowinski, and Brandon Sepulvado. 2026. ["AI-Assisted Conversational Interviewing: Effects on Data Quality and Respondent Experience."](https://doi.org/10.18148/srm/2026.v20i2.8624) Survey Research Methods 20(2): 161-180.
+
+-   Human or AI: Paik, Sejin, Tiago Ventura, Rebecca Ansell, Leticia Bode, Autumn Toney-Wails, and Lisa Singh. 2026. ["Humans show limited ability to distinguish human-authored from AI-generated political content on social media."](https://doi.org/10.1073/pnas.2534309123) Proceedings of the National Academy of Sciences 123(48).
+
+-   Open-ended responses: Mellon, Jonathan, Jack Bailey, Ralph Scott, James Breckwoldt, Marta Miori, and Phillip Schmedeman. 2024. ["Do AIs know what the most important issue is? Using language models to code open-text social survey responses at scale."](https://doi.org/10.1177/20531680241231468) Research & Politics 11(1).
+
+**Optional Readings**:
+
+-   Velez, Yamil Ricardo, and Patrick Liu. 2026. [*Tailored Experiments: Personalized Interventions Using Generative AI*](https://www.cambridge.org/core/elements/tailored-experiments/F961C3027D46830327E12CB78952F4CE). Cambridge Elements in Experimental Political Science. Cambridge University Press.
+
+-   Velez, Yamil Ricardo. 2025. ["Crowdsourced Adaptive Surveys."](https://doi.org/10.1017/pan.2024.34) Political Analysis 33(4): 284-297.
+
+-   Velez, Yamil Ricardo. 2026. ["Political psychology in an era of personalization: Misinformation research, generative AI, and the promise of tailored experiments."](https://doi.org/10.1111/pops.70206) Political Psychology 47(S1).
+
+-   Ashwin, Julian, Aditya Chhabra, and Vijayendra Rao. 2026. ["Using Large Language Models for Qualitative Analysis can Introduce Serious Bias."](https://doi.org/10.1177/00491241251338246) Sociological Methods & Research 55(3): 795-839.
+
+### Week 11: Synthetic Data (April 7 and April 12)
+
+**Wednesday, April 7 - Lecture:** Synthetic data: silicon samples, algorithmic fidelity, and their limits.
+
+**Monday, April 12 - Readings + Coding:** Student presentations and discussion of the applied papers. Coding: simulating survey respondents and comparing them with real data.
+
+**Applied Papers**:
+
+-   Argyle, Lisa P., Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, and David Wingate. 2023. ["Out of One, Many: Using Language Models to Simulate Human Samples."](https://doi.org/10.1017/pan.2023.2) Political Analysis 31(3): 337-351.
+
+-   Bisbee, James, Joshua D. Clinton, Cassy Dorff, Brenton Kenkel, and Jennifer M. Larson. 2024. ["Synthetic Replacements for Human Survey Data? The Perils of Large Language Models."](https://doi.org/10.1017/pan.2024.5) Political Analysis 32(4): 401-416.
+
+-   Ashokkumar, Ashwini, Luke Hewitt, Isaias Ghezae, and Robb Willer. 2026. ["Large language models can predict the results of social science experiments."](https://doi.org/10.1038/s41586-026-10742-x) Nature 656: 115-122.
+
+**Optional Readings**:
+
+-   von der Heyde, Leah, Anna-Carolina Haensch, and Alexander Wenz. 2026. ["Vox Populi, Vox AI? Using Large Language Models to Estimate German Vote Choice."](https://doi.org/10.1177/08944393251337014) Social Science Computer Review 44(3): 549-571.
+
+-   Peng, Tianyi, et al. 2026. ["Digital twins are funhouse mirrors: Five systematic distortions."](https://doi.org/10.1126/sciadv.aeh8260) Science Advances 12(36).
+
+### Week 12: Persuasion and Attitudes (April 14 and April 19)
+
+**Wednesday, April 14 - Lecture:** Persuasion, attitudes, and misinformation in conversations with AI.
+
+**Monday, April 19 - Readings:** Student presentations and discussion of the applied papers.
+
+**Applied Papers**:
+
+-   Velez, Yamil R., Julian Nikolovski, and Joshua L. Kalla. 2026. ["Eight weeks of stealth AI persuasion has little effect on political views: A field experiment."](https://arxiv.org/abs/2611.36730) arXiv preprint.
+
+-   Costello, Thomas H., Gordon Pennycook, and David G. Rand. 2024. ["Durably reducing conspiracy beliefs through dialogues with AI."](https://doi.org/10.1126/science.adq1814) Science 385(6714). Read it together with the [2026 erratum](https://doi.org/10.1126/science.aem1178).
+
+-   Vallejo Vera, Sebastián, Tiago Ventura, Ernesto Calvo, Paula Clerici, and Christian Arnold. 2026. ["Memory and Ideological Bias in Conversations With Large Language Models: Experimental Evidence Across Four Countries."](https://venturatiago.com/files/llm_memory_ideology.pdf) Pre-analysis plan.
+
+**Optional Readings**:
+
+-   Williams-Ceci, Sterling, et al. 2026. ["Biased AI writing assistants shift users' attitudes on societal issues."](https://doi.org/10.1126/sciadv.adw5578) Science Advances 12(11).
+
+### Week 13: Agents in Research (April 21 and April 26)
+
+**Wednesday, April 21 - Lecture + In-class Quiz:** Agents in the research process: uses, failures, and accountability. **We will start the class with the in-class quiz.**
+
+**Monday, April 26 - Readings + Coding:** Student presentations and discussion of the applied papers. Coding: using an agent in a small research task.
+
+**Required Readings (Not for student presentation)**:
+
+-   Hall, Andy. 2026. ["The 100x Research Institution."](https://freesystems.substack.com/p/the-100x-research-institution) Free Systems (Substack).
+
+**Applied Papers**:
+
+-   Xu, Yiqing, and Leo Yang Yang. 2026. ["Scaling Reproducibility: An AI-Assisted Workflow for Large-Scale Replication and Reanalysis."](https://arxiv.org/abs/2602.16733) arXiv preprint.
+
+-   Westwood, Sean J. 2025. ["The potential existential threat of large language models to online survey research."](https://doi.org/10.1073/pnas.2518075122) Proceedings of the National Academy of Sciences 122(47).
+
+-   Brodeur, Abel, et al. 2026. ["AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science."](https://doi.org/10.1073/pnas.2524747123) Proceedings of the National Academy of Sciences 123(22). Read it together with the [2026 correction](https://doi.org/10.1073/pnas.2621051123).
+
+**Optional Readings**:
+
+-   Messing, Solomon, and Joshua A. Tucker. 2026. ["The train has left the station: Agentic AI and the future of social science research."](https://www.brookings.edu/articles/the-train-has-left-the-station-agentic-ai-and-the-future-of-social-science-research/) Brookings.
+
+-   Asher, Samuel G. Z., et al. 2026. ["Do Claude Code and Codex P-Hack? Sycophancy and Statistical Analysis in Large Language Models."](https://www.andrewcwmyers.com/asher_et_al_LLM_sycophancy.pdf) Working paper.
+
+### Week 14: Final Project Preparation and Presentations (April 28 and May 3)
+
+**Wednesday, April 28 - Project Preparation:** Free class for project preparation, and meetings with me. 
+
+**Monday, May 3 - Presentations:** Final project (AI Eval) presentations.
+
+## Course Requirements
+
+| **Assignment**           | **Percentage of Grade** |
+|--------------------------|:-----------------------:|
+| Participation            |           10%           |
+| Quizzes on Readings      |           20%           |
+| Midterm                  |           20%           |
+| Student Presentation     |           20%           |
+| Final Project (AI Eval)  |           30%           |
+
+### Participation (10%)
+
+Your performance in the following aspects will be considered when assessing this part of your grade:
+
+-   Doing the assigned readings, and engaging in the in-class discussion.
+
+-   Active involvement during class sessions, including the coding meetings and the in-class exercises.
+
+-   Asking and answering questions on slack, sharing interesting materials, and anything that provides healthy contributions to the course.
+
+### Quizzes (20%)
+
+Three short in-class, pen-and-paper quizzes will be given during the semester, one before the midterm and two after the midterm. These quizzes are designed to help students check their understanding of core concepts and of the readings, including all the applied papers assigned before the quiz. Quizzes may include short conceptual questions, interpretation exercises, or simple applications of methods discussed in class. If you need to miss a quiz, please contact me as soon as reasonably possible. You will be given an opportunity to make up the quiz. A quiz missed without an excused absence cannot be made up.
+
+| Quiz  |              Date               |
+|:-----:|:-------------------------------:|
+| No. 1 | Monday, February 8 (Week 4)     |
+| No. 2 | Wednesday, March 31 (Week 10)   |
+| No. 3 | Wednesday, April 21 (Week 13)   |
+
+### Midterm (20%)
+
+A midterm will be held at the end of the theoretical block of the course. The midterm will be in class on Monday, February 22 (Week 6), and it will cover all the concepts we have seen in class up to the lecture before the exam. This is an in-class exam, no internet access will be allowed for the exam. 
+
+### Student Presentation (20%)
+
+On the first day of class (EOD), you will pick **one paper** from the applied papers listed in the weekly schedule. You should sign up for your paper in [this spreadsheet](https://docs.google.com/spreadsheets/d/1CiV1mG9JD1NOVf1MjFMeqGUAidWP72TH/edit?gid=458953488#gid=458953488). The presentations will happen in the second meeting of the week in which the paper is assigned. For the papers that were not selected, I will briefly talk about them in the prior lecture. 
+
+**Note:** I want at least one presentation per week, so I might re-arrange you if needed. 
+
+**As a presenter**, you have to prepare a quick 10 minutes presentation of the paper. Your presentation should focus on the **methods**. In particular, I want you to cover:
+
+-   Research question: one slide, very quick.
+
+-   Data: which data the authors use, and how they collected it.
+
+-   Methods: how the authors use generative AI in the paper. Which models do they use, and for what? Walk us through every step. Which decisions did the authors have to make to get these methods to work, and how did they check the results?
+
+-   Results: what do the authors learn?
+
+-  **Questions for discussion:** Bring at least three questions about the paper you presented for class discussion. This is very important, do not forget it. 
+
+**I DO NOT want a literature review.** The theory and the literature review of these papers are less relevant for us. Spend your 10 minutes on the data and the methods.
+
+### Final Project: AI Eval (30%)
+
+This class is designed to provide students the tools to understand and use generative AI in policy and research. In this sense, one of the goals is for you to learn how to evaluate AI models by yourself. For this reason, a considerable part of your grade will come from a project in which you will design, run, and present your own **AI Eval**, *applying concepts learned throughout the course*.
+
+An AI Eval is a test to understand how AI models behave. You ask a model, or several models, to respond to a set of prompts, and you measure their responses. The most well-known AI Evals are what the industry calls "benchmark tests". A benchmark works as a standardized exam: a set of questions with known answers, the same for every model, and a score at the end. **This is not what I want you to do here.** I want you to create your own test, examining a question you are interested in, and using a measure you consider appropriate to answer this question. One example is the [Dictatorship Eval](https://www.dictatoreval.org/), created by Andy Hall, which tests how models respond to the specific terrain of political power, from explicit authoritarian requests to their subtler variants. 
+
+The idea for this project comes from two classes on AI Evals, one by [Andy Hall](https://freesystems.substack.com/p/an-army-of-citizens-building-evals) at Stanford, and the other by [Drew Dimmery](https://ddimmery.com/posts/ai-eval-class/) at the Hertie School. I want you to read [Andy Hall's blogpost](https://freesystems.substack.com/p/an-army-of-citizens-building-evals) before you start working on your project. There you will see several examples of AI Evals built by undergraduate students, most of them on topics they care about. One student tested what the models know about the 2026 presidential election in Brazil. Others tested if the models change their moral positions when you frame the same dilemma in different ways, or if the models apply the same rules when you ask about different social groups.
+
+In your project, I want you to cover:
+
+-   Research question: what do you want to learn about these models, and who should care about the answer?
+
+-   Prompts: what do you plan to ask the models? Walk us through how you wrote your prompts, and what changes from one prompt to the other.
+
+-   Models: which models do you test, and why?
+
+-   Measure: how do you measure the responses, and why is this measure appropriate for your question? You can code the responses by hand, or use another model to code them. If you use a model, you need to validate a sample by hand, as we will see in class.
+
+-   Results: what do you learn from your AI Eval?
+
+-   Limitations: what can your AI Eval not tell us?
+
+The project is composed of three parts:
+
+-   a one-page project proposal (which will be discussed in class, and approved by me)
+-   an in-class presentation,
+-   a 10-page project report.
+
+Due dates and breakdowns for the project are as follows:
+
+| **Requirement**  | **Due**           | **Length**    | **Percentage** |
+|------------------|-------------------|---------------|----------------|
+| Project Proposal | March 17 (Week 8) | 1 page        | 5%             |
+| Presentation     | May 3 (Week 14)   | 10-15 minutes | 10%            |
+| Project Report   | Finals week       | 10 pages      | 15%            |
+
+**Project proposal and in-class exercise**
+
+We will use our class on Wednesday, March 17 (Week 8) to discuss your proposals. I will explain the activity in class. This is what you need to know for now:
+
+-   Before class, **each student** submits a one-page description of their AI Eval. In one page, tell me your question, a few examples of your prompts, the models you want to test, and your measure.
+
+-   In class, you will have to present your idea, and we will do an in-class activity. The goal is for you to get feedback on your idea, and to learn about the ideas of your colleagues. Then, you will have to form pairs to work together on an AI Eval.
+
+-   By the end of the day (EOD), you need to inform me who you will work with, and which proposal you will work on. **You must work in pairs.** You can pick one of the proposals presented in class, or a modified version of it.
+
+-   I will give 50 dollars to each pair to run some initial tests of your AI Eval.
+
+**Important notes about the final project**
+
+-   The final project **MUST** be an original AI Eval, with your own question, your own prompts, and your own measure. This is your main requirement. If you just run a benchmark that already exists, you will not get credit for it.
+
+-   You must work in pairs for the presentation and the report.
+
+-   You can use AI agents to help you write the code. **You cannot use AI to write the report.** The text of the report must be written by you and your partner. I will not grade your code. I will grade your question, your measure, and how you interpret the results.
+
+-   If you want to collect data from people for your project, talk to me. 
+
+-   For the presentation, you will have 10-15 minutes on Monday, May 3 to present your project.
+
+-   **Take the final project seriously**. After you graduate, in any path you take, you will need to show concrete examples of your portfolio. This is a good opportunity to start building one.
+
+**Submission of the Final Project**
+
+The final output of the project has two parts:
+
+-   Your in-class presentation
+
+-   A final 10-page report (I will share a template later in the semester). Add the full list of your prompts as an appendix. The appendix does not count for the 10 pages.
+
+You do not need to submit your code.
+
+### Grading
+
+Course grades will be determined according to the following scale:
+
+| Letter | Range       |
+|--------|-------------|
+| A      | 95% -- 100% |
+| A-     | 90% -- 94%  |
+| B+     | 87% -- 89%  |
+| B      | 84% -- 86%  |
+| B-     | 80% -- 83%  |
+| C+     | 77% -- 79%  |
+| C      | 73% -- 76%  |
+| C-     | 70% -- 72%  |
+| D+     | 67% -- 69%  |
+| D      | 60% -- 66%  |
+| F      | \< 60%      |
+
+Final scores are rounded to the nearest whole number.
+
+**Grades may be curved if there are no students receiving A's on the non-curved grading scale.**
+
+**Late assignments will be penalized a letter grade per day.**
+
+### Communication
+
+-   Class-relevant and/or coding-related questions, **`Slack` is the preferred method of communication**. Please use the general or the relevant channel for these questions.
+
+-   For private questions concerning the class, email is the preferred method of communication. All email messages must originate from your Georgetown University email account(s). ***Please email the professor directly rather than through the Canvas messaging system.***
+
+-   I will try my best to respond to all emails/slack questions ***within 24 hours*** of being sent during a weekday. ***I will not respond to emails/slack sent late Friday (after 5:00 pm) or during the weekend until Monday (9:00 am)***. Please plan accordingly if you have questions regarding current or upcoming assignments.
+
+-   Only reach out to me regarding a technical question, error, or issue after you made a good faith effort to debug/isolate your problem prior to reaching out. Learning how to search for help online is an important skill for data scientists.
+
+## Electronic Devices
+
+Our classes will be split between lecturing and coding exercises. During the **lecturing time**, the use of laptops, tablets, or other mobile devices is **NOT** permitted. If you have an urge to search for something during the lecture, you are free to quickly check on your laptop. This must be a quick check, no more than 5 minutes. When we are going over coding, you are free to open your laptops to work through our in-class examples. Audio and video recording is not allowed unless prior approval is given by the professor. Please mute all electronic devices during class.
+
+## Georgetown Policies
+
+### Disability
+
+If you believe you have a disability, then you should contact the Academic Resource Center (arc\@georgetown.edu) for further information. The Center is located in the Leavey Center, Suite 335 (202-687-8354). The Academic Resource Center is the campus office responsible for reviewing documentation provided by students with disabilities and for determining reasonable accommodations in accordance with the Americans with Disabilities Act (ADA) and University policies. For more information, go to http://academicsupport.georgetown.edu/disability/
+
+### Important Academic Policies and Academic Integrity
+
+McCourt School students are expected to uphold the academic policies set forth by Georgetown University and the Graduate School of Arts and Sciences. Students should therefore familiarize themselves with all the rules, regulations, and procedures relevant to their pursuit of a Graduate School degree. The policies are located at: http://grad.georgetown.edu/academics/policies/
+
+Applied to this course, I encourage you to discuss your ideas with your colleagues. In your written assignments, you should cite the sources you use.
+
+#### Generative AI Policy
+
+Generative AI is revolutionizing the world we live in. Education and research are two of the areas where its impact can be most profound. This is a moving target, and universities and educators are iteratively adjusting their practices to achieve two main goals: continue to provide a high-quality education and, at the same time, prepare students to be productive and take the best of the productivity gains brought by AI.
+
+Georgetown has recently published a set of principles for the use of artificial intelligence. Please read them [here](https://georgetown.app.box.com/s/6bop9nqkmvntjfaggabjo2f9zg5sq4hc).
+
+The most important of these principles, in my view, is the idea of **seeking productive friction**. Learning requires cognitive effort and friction. You can outsource most of your learning to Generative AI. This means AI will solve tasks for you, but you are not learning, and are not growing as a person and as a professional. Friction is a key part of learning. Try hard before outsourcing your learning to AI. This will make learning stick with you.
+
+The recent years of AI evolution, particularly the development of powerful AI Agents, have led me to modify how I design my courses. In concrete terms, this means the class will have more in-class, pen-and-paper activities (quizzes and midterm). For the final project, you can use AI to help you write the code and run your AI Eval, but AI cannot write your report. Particularly in this class, in which you will learn how to use AI, I will actually incentivize you to play around with agents and try to understand the papers we read. 
+
+For the in-class presentations and the project presentation, you can also use AI to support your learning. However, I will ask questions about the papers, and if you do not know how to answer them, you will lose points in the presentation.
+
+### Statement on Sexual Misconduct
+
+Georgetown University and its faculty are committed to supporting survivors and those impacted by sexual misconduct, which includes sexual assault, sexual harassment, relationship violence, and stalking. Georgetown requires faculty members, unless otherwise designated as confidential, to report all disclosures of sexual misconduct to the University Title IX Coordinator or a Deputy Title IX Coordinator. If you disclose an incident of sexual misconduct to a professor in or outside of the classroom (with the exception of disclosures in papers), that faculty member must report the incident to the Title IX Coordinator, or Deputy Title IX Coordinator. The coordinator will, in turn, reach out to the student to provide support, resources, and the option to meet. \[Please note that the student is not required to meet with the Title IX coordinator.\]. More information about reporting options and resources can be found on the [Sexual Misconduct Website](https://sexualassault.georgetown.edu/get-help/resourcecenter/).
+
+If you would prefer to speak to someone confidentially, Georgetown has a number of fully confidential professional resources that can provide support and assistance. These resources include: Health Education Services for Sexual Assault Response and Prevention: confidential email: sarp\[at\]georgetown.edu
+
+Counseling and Psychiatric Services (CAPS): 202.687.6985 or after hours, call (833) 960-3006 to reach Fonemed, a telehealth service; individuals may ask for the on-call CAPS clinician
+
+More information about reporting options and resources can be found on the [Sexual Misconduct Website](https://sexualassault.georgetown.edu/get-help/resourcecenter/).
+
+### Provost's Policy on Religious Observances
+
+Georgetown University promotes respect for all religions. Any student who is unable to attend classes or to participate in any examination, presentation, or assignment on a given day because of the observance of a major religious holiday or related travel shall be excused and provided with the opportunity to make up, without unreasonable burden, any work that has been missed for this reason and shall not in any other way be penalized for the absence or rescheduled work. Students will remain responsible for all assigned work. Students should notify professors in writing at the beginning of the semester of religious observances that conflict with their classes. The Office of the Provost, in consultation with Campus Ministry and the Registrar, will publish, before classes begin for a given term, a list of major religious holidays likely to affect Georgetown students. The Provost and the Main Campus Executive Faculty encourage faculty to accommodate students whose bona fide religious observances in other ways impede normal participation in a course. Students who cannot be accommodated should discuss the matter with an advising dean.
